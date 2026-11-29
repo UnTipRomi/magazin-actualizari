@@ -1,10 +1,10 @@
 {
- "versiune": "0.115",
- "descriere": "Corectie la repornirea Clientului: procesul vechi ramane activ pana porneste noua instanta; include si remedierea distribuirii actualizarilor catre Clienti.",
- "pachet": "pachete/0.115.bin",
- "sha256": "c2e706ec3f8a342c65b16861a9d9f888845a5ce5321e7452985e0e6f2d6061d6",
- "marime": 298379,
+ "versiune": "0.116",
+ "descriere": "Corectie blocaj la instalare: confirmarea ajunge inainte de oprirea serverului; paznicul inchide automat doar procesul vechi MAGAZIN daca nu se opreste dupa 30 secunde si continua actualizarea.",
+ "pachet": "pachete/0.116.bin",
+ "sha256": "0890f26ebafbbed097c22b544186e5c17a2ec97ee8789f2a7cd60a120bdf0543",
+ "marime": 298959,
  "catre": "toti",
- "data": "2026-11-29 22:41",
- "semnatura": "4tSw3DF5kvf90lrvBhcxohu411RbxRas54pxjP6dOQ5TOMFI9nUqdk0ptc8nCmCAa9XnjzaPSqtXiD/JEQavCQ=="
+ "data": "2026-11-29 22:53",
+ "semnatura": "Knzr8GGXAJ+wf1Jdx1ubVlETs362YuKKwfTyTQSIhC9gr7xzksLgp1NlLw9bAnN5orSkBfLrtXiOLV5KpO0zDw=="
 }
