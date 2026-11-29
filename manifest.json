@@ -1,10 +1,10 @@
 {
- "versiune": "0.116",
- "descriere": "Corectie blocaj la instalare: confirmarea ajunge inainte de oprirea serverului; paznicul inchide automat doar procesul vechi MAGAZIN daca nu se opreste dupa 30 secunde si continua actualizarea.",
- "pachet": "pachete/0.116.bin",
- "sha256": "0890f26ebafbbed097c22b544186e5c17a2ec97ee8789f2a7cd60a120bdf0543",
- "marime": 298959,
+ "versiune": "0.117",
+ "descriere": "Corectie blocaj la actualizare: paznicul detecteaza procesul MAGAZIN care tine portul ocupat dar nu mai raspunde si continua instalarea dupa oprirea lui.",
+ "pachet": "pachete/0.117.bin",
+ "sha256": "a6e729e4fd3bc30b73a98fb1ce4b2491573118c123ec07ea008a400307181905",
+ "marime": 299128,
  "catre": "toti",
- "data": "2026-11-29 22:53",
- "semnatura": "Knzr8GGXAJ+wf1Jdx1ubVlETs362YuKKwfTyTQSIhC9gr7xzksLgp1NlLw9bAnN5orSkBfLrtXiOLV5KpO0zDw=="
+ "data": "2026-11-29 23:02",
+ "semnatura": "ihcn8gsalOvwRDfBqHqkeMp7eP9Pm//qgk+XmD+G69qoscRbp1ZdTwPpVkfudYbqXABjVbpRJ5IH0jQ8Bs88Dw=="
 }
