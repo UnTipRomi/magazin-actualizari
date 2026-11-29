@@ -1,12 +1,12 @@
 {
  "applicationId": "ro.smartcont.wms",
  "pachet_minim": "MAGAZIN+WMS",
- "versionCode": 8,
- "versionName": "0.8",
- "pachet": "wms-android/releases/8.apk",
- "sha256": "b2d036bb4109bfd77ac111f8794de167dced913f27fe578179d48426f50360bc",
- "marime": 910784,
- "descriere": "Administrare terminale, sincronizare confirmata si compatibilitate Android recenta (target SDK 35).",
- "data": "2026-11-29 18:27",
- "semnatura": "3nsQWnhiNgd4JsrYYefF5i4FsVpEFp2WDYIlk/T7EkeY3BUjYyQbSzbQ9WoF++q7d4nmGiAcXtHQxil+3k5KCQ=="
+ "versionCode": 9,
+ "versionName": "0.9",
+ "pachet": "wms-android/releases/9.apk",
+ "sha256": "56104b622fe66050f5701d034bfabb1d9f590bd4173d6feb2bb1ac8d91ce549c",
+ "marime": 918976,
+ "descriere": "Recepții și punere la locație, verificare ambalare, retururi, reaprovizionare și funcții noi WMS.",
+ "data": "2026-11-29 19:00",
+ "semnatura": "98R4Zvx+EmC6AQbVq0I2fdnD1be3y3i6XYZlzDg7SrdXDt7wwQmwjQ2VaeIo7XfJhy3z45ax3TdBkPZdh5TsAQ=="
 }
