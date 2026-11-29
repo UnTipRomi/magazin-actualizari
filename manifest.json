@@ -1,10 +1,10 @@
 {
- "versiune": "0.110",
- "descriere": "WMS ruleaza pe calculatorul principal. Clientii Magazin au aceleasi ecrane WMS si trimit cererile catre server; licenta WMS si drepturile se verifica central.",
- "pachet": "pachete/0.110.bin",
- "sha256": "43c610fb586e9836a268d620bc110ff1770b06b11103de0db9a6d7f889a1443a",
- "marime": 296295,
+ "versiune": "0.111",
+ "descriere": "Clientul reincarca drepturile WMS de la server la intrare si periodic; resursele interfetei sunt versionate pentru a prelua meniul actual.",
+ "pachet": "pachete/0.111.bin",
+ "sha256": "d9abc5dc966d7323157606f4df21bdb00a7021d159773aad427f3d7e042a42c1",
+ "marime": 296951,
  "catre": "toti",
- "data": "2026-11-29 21:31",
- "semnatura": "QctK0OorVaB/v3BmkeoCpsctiuhpvAJL+sT5raw5dR6SuOp3XuCiD4te+RczpAprOmnIqO3UjThok3hvLuNSBw=="
+ "data": "2026-11-29 22:03",
+ "semnatura": "AhDbk+i0xmboRs8nZm63YbOkPUpp999wOFnajrRXrdd3/DJIT5tNfXTSC07NukmyhfMdnd3ldEeV5Tu63CLMCA=="
 }
