@@ -1,11 +1,11 @@
 {
- "versiune": "0.103",
- "descriere": "Audit WMS Mobile: acces la utilizatorii autorizati, confirmarea comenzilor de sincronizare si starea solicitarilor pe terminale.",
- "pachet": "pachete/0.103.bin",
- "sha256": "6e10cfc1296f76d5dc905e3c485918bfca725be8628b1dd679cc70b4b0ee64f8",
- "marime": 1181969,
+ "versiune": "0.104",
+ "descriere": "WMS extins: receptii verificate si punere la locatie, picking ordonat pe locatii, ambalare scanata, expediere cu AWB, retururi, praguri de reaprovizionare si indicatori de depozit. Include WMS Android 0.9.",
+ "pachet": "pachete/0.104.bin",
+ "sha256": "cabcc3c6c20e2cb3dbe9e208ebbe294bcf2c8af70efdf7ccd6a5725d179eba78",
+ "marime": 1200775,
  "catre": "toti",
- "data": "2026-11-29 18:27",
+ "data": "2026-11-29 19:00",
  "pachet_minim": "MAGAZIN+WMS",
- "semnatura": "2nv1N7prcQuIjB4dCEpUxM0DDKPOdtA4McEXjrpkTVAMoT/bW3iDdQmDzi49+COWglrG5FEa1QLCroViIoJxCQ=="
+ "semnatura": "NKY0GL9xWB+5oSZEa61CcOgW56lbZ9HavawblwNvspe9Fkf3mk7e9hI4DLLxtXhkAH2wX1CG9C5YgRsrRFuuDg=="
 }
