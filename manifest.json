@@ -1,11 +1,11 @@
 {
- "versiune": "0.102",
- "descriere": "Dispozitive mobile: utilizator conectat, starea terminalului, sincronizare, blocare, deconectare si actualizare.",
- "pachet": "pachete/0.102.bin",
- "sha256": "c2d749e1f4e213d2b544c1299e3e0ce196d8af91b8db3df8d7ab7e7a4dd6808f",
- "marime": 1181159,
+ "versiune": "0.103",
+ "descriere": "Audit WMS Mobile: acces la utilizatorii autorizati, confirmarea comenzilor de sincronizare si starea solicitarilor pe terminale.",
+ "pachet": "pachete/0.103.bin",
+ "sha256": "6e10cfc1296f76d5dc905e3c485918bfca725be8628b1dd679cc70b4b0ee64f8",
+ "marime": 1181969,
  "catre": "toti",
- "data": "2026-11-29 18:18",
+ "data": "2026-11-29 18:27",
  "pachet_minim": "MAGAZIN+WMS",
- "semnatura": "A8Iy4jqj/+kVreZ6u6U0ViqMPxOq5xfU6+DYro3z2fB2nZEAQqZsuG1jonS3M3GgXH0scbFerpVU8Vdqb+LtBg=="
+ "semnatura": "2nv1N7prcQuIjB4dCEpUxM0DDKPOdtA4McEXjrpkTVAMoT/bW3iDdQmDzi49+COWglrG5FEa1QLCroViIoJxCQ=="
 }
