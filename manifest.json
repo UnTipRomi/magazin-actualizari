@@ -1,11 +1,11 @@
 {
- "versiune": "0.104",
- "descriere": "WMS extins: receptii verificate si punere la locatie, picking ordonat pe locatii, ambalare scanata, expediere cu AWB, retururi, praguri de reaprovizionare si indicatori de depozit. Include WMS Android 0.9.",
- "pachet": "pachete/0.104.bin",
- "sha256": "cabcc3c6c20e2cb3dbe9e208ebbe294bcf2c8af70efdf7ccd6a5725d179eba78",
- "marime": 1200775,
+ "versiune": "0.105",
+ "descriere": "Fluxuri WMS complete: receptii verificate, punere la locatie, picking pe traseul locatiilor, ambalare scanata, expediere cu AWB, retururi, praguri de reaprovizionare si indicatori. Include WMS Android 1.0.",
+ "pachet": "pachete/0.105.bin",
+ "sha256": "9397efc9f7d9c1c51fc74461de1e34ecf54e177d8a8b1473c43f579b0d9d65a8",
+ "marime": 1201704,
  "catre": "toti",
- "data": "2026-11-29 19:00",
+ "data": "2026-11-29 19:03",
  "pachet_minim": "MAGAZIN+WMS",
- "semnatura": "NKY0GL9xWB+5oSZEa61CcOgW56lbZ9HavawblwNvspe9Fkf3mk7e9hI4DLLxtXhkAH2wX1CG9C5YgRsrRFuuDg=="
+ "semnatura": "dfOErJuGL1CMWG73mkFsxGrrNzuoLtZA2QIG9GQfU4nCearRHiZddjsROk0fBkdxq3zmqlPehMIC8nNxga3TCw=="
 }
