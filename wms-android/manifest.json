@@ -1,12 +1,12 @@
 {
  "applicationId": "ro.smartcont.wms",
  "pachet_minim": "MAGAZIN+WMS",
- "versionCode": 10,
- "versionName": "1.0",
- "pachet": "wms-android/releases/10.apk",
- "sha256": "3e10b0361cbf1600dbded9b382e91f812da52e83333cb1a923229fb40db65933",
+ "versionCode": 11,
+ "versionName": "1.1",
+ "pachet": "wms-android/releases/11.apk",
+ "sha256": "1a3dbe1490fa6e6f7f0f802afb3fddf92c131dc342640950a08479241856eb9c",
  "marime": 918976,
- "descriere": "WMS Mobile: receptii si punere la locatie, ambalare verificata, retururi, reaprovizionare si gestionarea scanarilor respinse.",
- "data": "2026-11-29 19:03",
- "semnatura": "eUGB5uCsZevgmnMr7cu4ZqrdNpiD/MoY2OYANVKBtwixGJZIcJZxpH0r4k+2/ImLrIvkfr77RPpNN/nxybklCQ=="
+ "descriere": "WMS Mobile: scanare asistata la receptie, putere la locatie, ambalare, retur si reaprovizionare offline, cu coada de operatiuni respinse.",
+ "data": "2026-11-29 19:06",
+ "semnatura": "qhpzeeltmMrb4bSKmJfHM8xMybK14NeTOFhLZqs5q1jAk/UM8RC8R4hRhbKk0yEx639Y8TSV23GpjgYPXGuEDQ=="
 }
