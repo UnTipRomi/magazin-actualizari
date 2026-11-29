@@ -1,11 +1,11 @@
 {
- "versiune": "0.107",
- "descriere": "WMS extins: receptii, punere la locatie, picking ordonat, ambalare, expediere, retur, reaprovizionare scanata si indicatori. Corectii de concurenta si retry idempotent; coada offline si sarcina Android restaurate dupa repornire. Include WMS Android 1.2.",
- "pachet": "pachete/0.107.bin",
- "sha256": "b655d04f11a6733a99e1500b7877a35fe3bf7283710d32a5024a83b0cba8c358",
- "marime": 1203838,
+ "versiune": "0.108",
+ "descriere": "WMS: receptii concurente validate, punere la locatie atomica, picking ordonat, ambalare si retur idempotente, expediere cu AWB, reaprovizionare scanata, indicatori si dispozitive mobile. Offline: sarcina restaurata dupa repornire, erori operationale vizibile. Include WMS Android 1.3.",
+ "pachet": "pachete/0.108.bin",
+ "sha256": "d1d90e289dbe0ea3ae0ea492ee0f17209b69e7dfc9f553f6af3b647f0300bd5a",
+ "marime": 1204958,
  "catre": "toti",
- "data": "2026-11-29 19:36",
+ "data": "2026-11-29 19:39",
  "pachet_minim": "MAGAZIN+WMS",
- "semnatura": "1PECh/6s5bB9RevTilm9xRKOoxYhvI+vex6oz52GjlYfjiDbRySoHAlZaCzEI+biVqMZzI0OX7BiNE71hH1JAg=="
+ "semnatura": "IpVq7bfv/xsnpHU42uYIdzbJyBE+18HlYRHLIPPfKHFhv7Sa4unH5kBVujuHIclnb2CiVPOLyqCDws7qwndlCA=="
 }
