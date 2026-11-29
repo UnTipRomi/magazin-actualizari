@@ -1,12 +1,12 @@
 {
  "applicationId": "ro.smartcont.wms",
  "pachet_minim": "MAGAZIN+WMS",
- "versionCode": 5,
- "versionName": "0.5",
- "pachet": "wms-android/releases/5.apk",
- "sha256": "bf6e5c0c057897709f2e722bfe6233e5c2e083e26669faafcbb81b84534bca2b",
- "marime": 992704,
- "descriere": "WMS Android 0.5: afiseaza versiunea instalata, verifica la fiecare conectare/reconectare la server si apoi periodic la 15 minute; include verificare manuala a actualizarilor si deconectare sigura cu pastrarea cozii locale.",
- "data": "2026-11-29 17:43",
- "semnatura": "QsKLSDEOZidIEYnWhqusN1Lc3Ju/tJYQF+WWbWrcpAhsQrXoVuINZi+njM1cifrnzJS/7hce5DSIQdpCJVuqDA=="
+ "versionCode": 6,
+ "versionName": "0.6",
+ "pachet": "wms-android/releases/6.apk",
+ "sha256": "eafa834c2e70f3a6643ad3a2a6ea0736cb1bc61e337d811a372d41e13a823936",
+ "marime": 906688,
+ "descriere": "Lista terminalelor si utilizatorilor, raportarea scanarilor nesincronizate si comenzi remote de sincronizare/actualizare.",
+ "data": "2026-11-29 18:16",
+ "semnatura": "g4811+l0+9troIEcwgeK1GjbqPGmCxeoH6G1TcAo51R5niHG66+mZHlCEdGszAp7w4MnbWqyYoXFF8FJRMl0CQ=="
 }
