@@ -1,10 +1,10 @@
 {
- "versiune": "0.118",
- "descriere": "Corectie repornire dupa actualizare: paznicul poate importa modulul licentei din Python-ul inclus si reporneste programul dupa instalare.",
- "pachet": "pachete/0.118.bin",
- "sha256": "f8fcc980c9bce2bc0bd7fa6f832b339b5f3cfcab2a816cb5f9e5a2cd5009bb88",
- "marime": 299287,
+ "versiune": "0.119",
+ "descriere": "Prima pornire dupa activarea licentei cere rolul Server + Client sau Client; pentru Client verifica IP-ul si numele calculatorului server. Fereastra MAGAZIN se maximizeaza automat dupa pornire si actualizare.",
+ "pachet": "pachete/0.119.bin",
+ "sha256": "7fbdd6880ef61bd2da5f6f58ed2cd54a233dd016e959efe34d49c3a6534fcf0a",
+ "marime": 304879,
  "catre": "toti",
- "data": "2026-11-29 23:20",
- "semnatura": "FlyMtC+TdhAptK6tMj+gYJVJBQkQwL1pjW9MtZ9URzfUIhhjxtu23fQnvT4Qh5liYqo3SAkhLDV2x+1Ou21wBg=="
+ "data": "2026-11-29 23:38",
+ "semnatura": "+UhZlUws/aoMEs4jFgVFc2TD3vrrZqfv8fHR24lRzKK1n9CwWdCjLWle3bcXVyz34+FsFBhCGzGm8DQ4a8pJBw=="
 }
