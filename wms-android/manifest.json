@@ -1,12 +1,12 @@
 {
  "applicationId": "ro.smartcont.wms",
  "pachet_minim": "MAGAZIN+WMS",
- "versionCode": 2,
- "versionName": "0.2",
- "pachet": "wms-android/releases/2.apk",
- "sha256": "fa9ccd6cd3f2f30a170ca3a23a2f475fd4a8ae18d119b057b5fce5eaafb92bbe",
- "marime": 966149,
- "descriere": "WMS Android 0.2",
- "data": "2026-11-29 16:29",
- "semnatura": "ZiuOf3egASsP0z9xQT/t80oyFGjYdyAGboc69ZHi9yI0Dyb9vngTm7rE73fiCqJaloDD4gC65pyj2PAyXR66Dg=="
+ "versionCode": 3,
+ "versionName": "0.3",
+ "pachet": "wms-android/releases/3.apk",
+ "sha256": "4c1f8a56fec4506f90ed9a6316468c7f2599eb6140ff2752a1da7c091bd45f6b",
+ "marime": 982256,
+ "descriere": "WMS Android 0.3: interfata redesenata, navigare pe sectiuni si icon nou.",
+ "data": "2026-11-29 17:07",
+ "semnatura": "EEuhHRRC84KS8TenqXsrSFiHD2mp46B7yypz//T1jvdI9QeH1FzgMlJ73VSBSZOBebAORKuXhoU+987SDco8CA=="
 }
