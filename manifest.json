@@ -1,10 +1,11 @@
 {
- "versiune": "0.100",
- "descriere": "MAGAZIN 0.100: manualul Ajutor include exceptia Firewall pentru WMS si depanarea conexiunii locale.",
- "pachet": "pachete/0.100.bin",
- "sha256": "da21c3e9b1589d27d6d413c963ec8184c10dfefe4ce0dbfcc952a19ca07c72f1",
- "marime": 2971635,
+ "versiune": "0.101",
+ "descriere": "Administrarea terminalelor WMS Mobile din MAGAZIN: utilizator, stare, sincronizare, blocare, deconectare si actualizare.",
+ "pachet": "pachete/0.101.bin",
+ "sha256": "0bd68172d2a23702e971aa727d5d2a452a84e94eb7ab7031265da6022f372411",
+ "marime": 1180958,
  "catre": "toti",
- "data": "2026-11-29 17:14",
- "semnatura": "L3wUZqhS65SNUgVArxnXtgJ0OHlzQlVQt90mtCstQwoXoulX1axGAZUriUsEdVoUenEdfS0j/M+53zGqXaMGCA=="
+ "data": "2026-11-29 18:16",
+ "pachet_minim": "MAGAZIN+WMS",
+ "semnatura": "X2Pc92nvFP3N3VhkMFIw4VBqFY39TwoCcrvN2/bmfLFVSzEZ69cpx2/Fut4YdNbbGMilXXajmY+BnlB69i7MAA=="
 }
