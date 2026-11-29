@@ -1,10 +1,10 @@
 {
- "versiune": "0.120",
- "descriere": "Inchiderea Clientului dupa pierderea legaturii nu mai asteapta cererile si salvarile catre server; avertizeaza daca sunt modificari nesalvate. Testul Fisco verifica starea reala a casei in API-ul actual si este compatibil cu versiuni vechi; detectarea Fisco activeaza legatura.",
- "pachet": "pachete/0.120.bin",
- "sha256": "59e64b28ab23c6638f85c2be1d2f5d42dec6cff7982aeb06320702b156eeb258",
- "marime": 310785,
+ "versiune": "0.121",
+ "descriere": "Flux Fisco pe statia desemnata, coada persistenta pentru bonuri si POS, confirmare si scadere stoc numai dupa validarea bonului; mesaje pentru asteptare, eroare si abandonare.",
+ "pachet": "pachete/0.121.bin",
+ "sha256": "0317333d7c785f1bb48b1eb77e3bdefca9d9d3c637679262de7125ef5a4e38f6",
+ "marime": 318275,
  "catre": "toti",
- "data": "2026-11-29 23:48",
- "semnatura": "EJwSuUKcPlEnLlo1W7tgs5a22IPARiZ/MVLoXwJehkIDp9cvCFx2rlRP8jM6cxirPjN8GeL7DS6cT31p/hRCCw=="
+ "data": "2026-11-30 00:52",
+ "semnatura": "7ootrpyCiU81k64HzGe2IX0CQlH65fTJPU6FVxxLEjHkwLGdNA3vE6JC3KV2W8Oq+9en/M/3H0d0BKUchbFnBQ=="
 }
