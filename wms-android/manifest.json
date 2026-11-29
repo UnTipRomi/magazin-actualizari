@@ -1,0 +1,12 @@
+{
+ "applicationId": "ro.smartcont.wms",
+ "pachet_minim": "MAGAZIN+WMS",
+ "versionCode": 2,
+ "versionName": "0.2",
+ "pachet": "wms-android/releases/2.apk",
+ "sha256": "fa9ccd6cd3f2f30a170ca3a23a2f475fd4a8ae18d119b057b5fce5eaafb92bbe",
+ "marime": 966149,
+ "descriere": "WMS Android 0.2",
+ "data": "2026-11-29 16:29",
+ "semnatura": "ZiuOf3egASsP0z9xQT/t80oyFGjYdyAGboc69ZHi9yI0Dyb9vngTm7rE73fiCqJaloDD4gC65pyj2PAyXR66Dg=="
+}
