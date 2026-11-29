@@ -1,12 +1,12 @@
 {
  "applicationId": "ro.smartcont.wms",
  "pachet_minim": "MAGAZIN+WMS",
- "versionCode": 12,
- "versionName": "1.2",
- "pachet": "wms-android/releases/12.apk",
- "sha256": "68318bcd96000487f3b25ea02a01c8af6fce92cff9e4e6c0ed72c34e0d100455",
+ "versionCode": 13,
+ "versionName": "1.3",
+ "pachet": "wms-android/releases/13.apk",
+ "sha256": "4872838f69ede6541932f04bc2769e86a70bea6cad728873b448321369fcb617",
  "marime": 923072,
- "descriere": "Continuitate offline imbunatatita: sarcina activa si sectiunea se restaureaza la repornire; scanarile invalide se curata, iar reaprovizionarea este scanata si sincronizata.",
- "data": "2026-11-29 19:36",
- "semnatura": "nQBx0z8fGj6m/m5Zzw+1M1+did1FRZmZkLCKRqI77N9C/plu0vkUAjZrkgpuXYBQpDmJoFtHau1crslshmW0DA=="
+ "descriere": "Corectie reaprovizionare pe Zebra: scanarea este rutata corect. Sarcina mobila se restaureaza dupa repornire; erorile offline se pot verifica si sterge.",
+ "data": "2026-11-29 19:39",
+ "semnatura": "mNVHNm5elnw5EyRxSKNF6regYsU9S3KHDUCHIctnrvmDQV42wen5w9lrTJAlsN6B3xETjHlON4GvEbhcykd4Bw=="
 }
