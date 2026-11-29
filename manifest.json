@@ -1,10 +1,10 @@
 {
- "versiune": "0.119",
- "descriere": "Prima pornire dupa activarea licentei cere rolul Server + Client sau Client; pentru Client verifica IP-ul si numele calculatorului server. Fereastra MAGAZIN se maximizeaza automat dupa pornire si actualizare.",
- "pachet": "pachete/0.119.bin",
- "sha256": "7fbdd6880ef61bd2da5f6f58ed2cd54a233dd016e959efe34d49c3a6534fcf0a",
- "marime": 304879,
+ "versiune": "0.120",
+ "descriere": "Inchiderea Clientului dupa pierderea legaturii nu mai asteapta cererile si salvarile catre server; avertizeaza daca sunt modificari nesalvate. Testul Fisco verifica starea reala a casei in API-ul actual si este compatibil cu versiuni vechi; detectarea Fisco activeaza legatura.",
+ "pachet": "pachete/0.120.bin",
+ "sha256": "59e64b28ab23c6638f85c2be1d2f5d42dec6cff7982aeb06320702b156eeb258",
+ "marime": 310785,
  "catre": "toti",
- "data": "2026-11-29 23:38",
- "semnatura": "+UhZlUws/aoMEs4jFgVFc2TD3vrrZqfv8fHR24lRzKK1n9CwWdCjLWle3bcXVyz34+FsFBhCGzGm8DQ4a8pJBw=="
+ "data": "2026-11-29 23:48",
+ "semnatura": "EJwSuUKcPlEnLlo1W7tgs5a22IPARiZ/MVLoXwJehkIDp9cvCFx2rlRP8jM6cxirPjN8GeL7DS6cT31p/hRCCw=="
 }
