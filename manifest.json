@@ -1,10 +1,10 @@
 {
- "versiune": "0.114",
- "descriere": "Clienti din retea pot descarca actualizarea de la server chiar daca serverul este deja actualizat; repornirea Clientului asteapta oprirea corecta a procesului.",
- "pachet": "pachete/0.114.bin",
- "sha256": "f954422662a386f65b8e7fb9f2c50396dbc5ad9db0e1de3c173edaead25d3826",
- "marime": 298274,
+ "versiune": "0.115",
+ "descriere": "Corectie la repornirea Clientului: procesul vechi ramane activ pana porneste noua instanta; include si remedierea distribuirii actualizarilor catre Clienti.",
+ "pachet": "pachete/0.115.bin",
+ "sha256": "c2e706ec3f8a342c65b16861a9d9f888845a5ce5321e7452985e0e6f2d6061d6",
+ "marime": 298379,
  "catre": "toti",
- "data": "2026-11-29 22:29",
- "semnatura": "09UcTtv0U5QJs+Ps+AFw5KJtzm6Kj2aOZ4h6epemcL6oC5icKik/LA1qZmbRku1cT+Yon6YxoFvHDpmuBh58BQ=="
+ "data": "2026-11-29 22:41",
+ "semnatura": "4tSw3DF5kvf90lrvBhcxohu411RbxRas54pxjP6dOQ5TOMFI9nUqdk0ptc8nCmCAa9XnjzaPSqtXiD/JEQavCQ=="
 }
