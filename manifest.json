@@ -1,10 +1,10 @@
 {
- "versiune": "0.117",
- "descriere": "Corectie blocaj la actualizare: paznicul detecteaza procesul MAGAZIN care tine portul ocupat dar nu mai raspunde si continua instalarea dupa oprirea lui.",
- "pachet": "pachete/0.117.bin",
- "sha256": "a6e729e4fd3bc30b73a98fb1ce4b2491573118c123ec07ea008a400307181905",
- "marime": 299128,
+ "versiune": "0.118",
+ "descriere": "Corectie repornire dupa actualizare: paznicul poate importa modulul licentei din Python-ul inclus si reporneste programul dupa instalare.",
+ "pachet": "pachete/0.118.bin",
+ "sha256": "f8fcc980c9bce2bc0bd7fa6f832b339b5f3cfcab2a816cb5f9e5a2cd5009bb88",
+ "marime": 299287,
  "catre": "toti",
- "data": "2026-11-29 23:02",
- "semnatura": "ihcn8gsalOvwRDfBqHqkeMp7eP9Pm//qgk+XmD+G69qoscRbp1ZdTwPpVkfudYbqXABjVbpRJ5IH0jQ8Bs88Dw=="
+ "data": "2026-11-29 23:20",
+ "semnatura": "FlyMtC+TdhAptK6tMj+gYJVJBQkQwL1pjW9MtZ9URzfUIhhjxtu23fQnvT4Qh5liYqo3SAkhLDV2x+1Ou21wBg=="
 }
