@@ -1,10 +1,10 @@
 {
- "versiune": "0.111",
- "descriere": "Clientul reincarca drepturile WMS de la server la intrare si periodic; resursele interfetei sunt versionate pentru a prelua meniul actual.",
- "pachet": "pachete/0.111.bin",
- "sha256": "d9abc5dc966d7323157606f4df21bdb00a7021d159773aad427f3d7e042a42c1",
- "marime": 296951,
+ "versiune": "0.112",
+ "descriere": "Clientul lasa ecranele WMS active pe baza licentei centrale; serverul autorizeaza fiecare operatie dupa drepturile utilizatorului.",
+ "pachet": "pachete/0.112.bin",
+ "sha256": "7aa623553cd01202012c5c94bd7d09338b8ee41dd1a9a069cede78eb4971d3bb",
+ "marime": 297114,
  "catre": "toti",
- "data": "2026-11-29 22:03",
- "semnatura": "AhDbk+i0xmboRs8nZm63YbOkPUpp999wOFnajrRXrdd3/DJIT5tNfXTSC07NukmyhfMdnd3ldEeV5Tu63CLMCA=="
+ "data": "2026-11-29 22:07",
+ "semnatura": "YGNyBEYY7GrU4lVMACiNUalwmm8Mk2dhl+W2IKsyXJd/+bGczxXE/pg4T4piyUhVWR07hD8bN48C1WdwoGeyDg=="
 }
