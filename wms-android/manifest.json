@@ -1,12 +1,12 @@
 {
  "applicationId": "ro.smartcont.wms",
  "pachet_minim": "MAGAZIN+WMS",
- "versionCode": 6,
- "versionName": "0.6",
- "pachet": "wms-android/releases/6.apk",
- "sha256": "eafa834c2e70f3a6643ad3a2a6ea0736cb1bc61e337d811a372d41e13a823936",
+ "versionCode": 7,
+ "versionName": "0.7",
+ "pachet": "wms-android/releases/7.apk",
+ "sha256": "16ce6ae103541034c3bca1566ba82eba1367b248338397492bd64420034ba7a5",
  "marime": 906688,
- "descriere": "Lista terminalelor si utilizatorilor, raportarea scanarilor nesincronizate si comenzi remote de sincronizare/actualizare.",
- "data": "2026-11-29 18:16",
- "semnatura": "g4811+l0+9troIEcwgeK1GjbqPGmCxeoH6G1TcAo51R5niHG66+mZHlCEdGszAp7w4MnbWqyYoXFF8FJRMl0CQ=="
+ "descriere": "Administrarea terminalelor si confirmarea sincronizarii dupa transmiterea cu succes.",
+ "data": "2026-11-29 18:19",
+ "semnatura": "j7+eTiIsOI8kQAh62FCdacCAF57A/QePzXFSzFc3OwH+LWHgtJo5Ny9uSRL4tOIVMpCSMRG/K/6BT3hhevADAQ=="
 }
