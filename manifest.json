@@ -1,10 +1,10 @@
 {
- "versiune": "0.112",
- "descriere": "Clientul lasa ecranele WMS active pe baza licentei centrale; serverul autorizeaza fiecare operatie dupa drepturile utilizatorului.",
- "pachet": "pachete/0.112.bin",
- "sha256": "7aa623553cd01202012c5c94bd7d09338b8ee41dd1a9a069cede78eb4971d3bb",
- "marime": 297114,
+ "versiune": "0.113",
+ "descriere": "Clientul incearca numele serverului si IP-ul la descarcarea update-ului; Despre afiseaza versiunile Client si Server separat.",
+ "pachet": "pachete/0.113.bin",
+ "sha256": "5e76dc88acad01a433cf46327e9f6e760378660084607671efc3ef98c47c7263",
+ "marime": 297298,
  "catre": "toti",
- "data": "2026-11-29 22:07",
- "semnatura": "YGNyBEYY7GrU4lVMACiNUalwmm8Mk2dhl+W2IKsyXJd/+bGczxXE/pg4T4piyUhVWR07hD8bN48C1WdwoGeyDg=="
+ "data": "2026-11-29 22:20",
+ "semnatura": "hmUSRDz64vNie5ROUD5i/x1rY1UO5c118ytKhDQvtypmmrJAP93T9aCOL0twrBE5ncjhwBwINI+z5RQB6ZN8Bg=="
 }
