@@ -2,9 +2,9 @@
  "versiune": "0.140",
  "descriere": "Aprobari temporare limitate la cele sapte fluxuri stabilite; eliminata vanzarea fara confirmarea casei; manual actualizat.",
  "pachet": "pachete/0.140.bin",
- "sha256": "82f67a2b09329ec6f21eae187eec3e726d4828db7afd0ac628ee75ec0d2353ab",
- "marime": 3520836,
+ "sha256": "9c9f55d8c0b68919369b54c848b925a5fb64fce727ece61fba283e2ed7524b29",
+ "marime": 3520853,
  "catre": "toti",
- "data": "2026-12-01 23:03",
- "semnatura": "s0jtQfSuBrexgrBOFUMSsVfxAp/izFjHD2SzrcCIIqtKFL9R7z6NDCQ6MToZ9YBJLbR6l8h3cis6lVKy4iJFBg=="
+ "data": "2026-12-01 23:05",
+ "semnatura": "4cMtTKfLPDA23vYLs/kFcPXta5NhjD68PkIOSFIH9YMtTEASv+WuZYZCpLWyQRqkEkMmzlbe4uoxI3UNGVGjBQ=="
 }
