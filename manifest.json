@@ -1,10 +1,10 @@
 {
- "versiune": "0.132",
- "descriere": "Copii de siguranta: rotatie locala de maximum 3 copii verificate; copie lunara separata dupa inchiderea reusita a lunii; recunoastere si restaurare copii MAGAZIN mai vechi.",
- "pachet": "pachete/0.132.bin",
- "sha256": "f9e02c174775860c6d3f4763569b5b808e28fe870d4446f98788173d12aedf51",
- "marime": 3017766,
+ "versiune": "0.133",
+ "descriere": "Backup zilnic cloud separat pe firma, cu verificare si rotatie per firma; Diagnostic verifica distinct copiile locale si cloud. Copiile locale si lunare isi pastreaza regulile.",
+ "pachet": "pachete/0.133.bin",
+ "sha256": "ae8903c0f03da3658cf39ba9ca2efd007b587ddf16881c1a0033bc7124b434ae",
+ "marime": 3020631,
  "catre": "toti",
- "data": "2026-12-01 15:38",
- "semnatura": "lzZlRKHzZ66xhPhD9RBbVCsttCeFZ3fQvOIM3Srk4RAwuOrTWSjzmOztzOL8iDqwlinXyhA8zUb5A+CrOrruDg=="
+ "data": "2026-12-01 16:05",
+ "semnatura": "0AivFljsX0+hB72jRK5kjdPfVWpZ4gJ9TazXLI1q47X0q0qMgI1nWBkq2wQjdsNARPcbIFqK/Q3eBA+T4rePDQ=="
 }
