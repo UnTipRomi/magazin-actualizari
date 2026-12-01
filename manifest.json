@@ -1,10 +1,10 @@
 {
- "versiune": "0.134",
- "descriere": "Restaurarea copiilor afiseaza firma si codul fiscal si cere confirmare explicita daca firma difera; verificare aplicata si pe server. Manualul Ajutor a fost actualizat.",
- "pachet": "pachete/0.134.bin",
- "sha256": "29f6c62492370e16de1fedebf7b608f29718ff8af3945d07e0e2272759c659f8",
- "marime": 3021973,
+ "versiune": "0.135",
+ "descriere": "La prima pornire pe server, confirmarea firmei dintr-o baza MAGAZIN existenta; oprire fara modificari la refuz; actualizare manual.",
+ "pachet": "pachete/0.135.bin",
+ "sha256": "adf395a5fffac0f62c5aa2ec7d5d61078cc259e659f49a1e380d62027b2807e9",
+ "marime": 3023883,
  "catre": "toti",
- "data": "2026-12-01 16:23",
- "semnatura": "I5f2TfsZ3JHwWgw1dCDVUIbqEaExvkt7fexj71zr+PYZ5hcyRl2I4K/bJKXmaqWXsjgNiqbeAPBadCRUlopOAA=="
+ "data": "2026-12-01 16:51",
+ "semnatura": "vIAa0MX9UTYfV0y3ccdxL5vKpuIWjB5C3ALNf6tvNMHs2nIXgt3wet9jda7E09u14X45rEx047dZs4iqMZSuAA=="
 }
