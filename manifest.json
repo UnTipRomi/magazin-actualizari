@@ -1,10 +1,10 @@
 {
- "versiune": "0.127",
- "descriere": "Ajutor → Diagnostic: stare, constatare si sugestii pentru server, baza de date, copii, licenta, actualizari, WMS si Fisco; nu modifica date. Rapoarte → Atentionari stoc: prag minim, stoc epuizat, fara locatie WMS/NEALOCAT, cautare, tiparire si export CSV.",
- "pachet": "pachete/0.127.bin",
- "sha256": "e5e720d87952ce9801197bcdef315171a61dec02579699e2053141ed91e87b34",
- "marime": 3014879,
+ "versiune": "0.128",
+ "descriere": "Ajutor → Diagnostic: stare, constatare si sugestii pentru server, baza de date, copii, licenta, actualizari, WMS si Fisco; nu modifica date. Rapoarte → Atentionari stoc: prag minim, stoc zero/epuizat inclusiv fara prag, fara locatie WMS/NEALOCAT, cautare, tiparire si export CSV.",
+ "pachet": "pachete/0.128.bin",
+ "sha256": "2013d738977c91ef36d0394a96f416af7d01dcba1e397a9446b20122c1d4e6b4",
+ "marime": 3014937,
  "catre": "toti",
- "data": "2026-12-01 12:49",
- "semnatura": "l4yAFSgvcO1BIBERIPasP0Mii4CyggapIVI+BsBgYKvkpVOX0hH2R7C8cr4MGJ5CfVtx2sv3Yuzvxyfycmx2Dw=="
+ "data": "2026-12-01 12:52",
+ "semnatura": "KOO+55jqb4KpOgkrtLVDtBDTP1YQ853m46gIMrBlsqq3r6eJA5SYUe7qedrFO4jFrbVeu1gsa8OyRA0AEjxGAw=="
 }
