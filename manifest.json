@@ -1,10 +1,10 @@
 {
- "versiune": "0.139",
- "descriere": "Logare cu functie preluata din cont; creare unica a administratorului initial pe Server + Client; administrarea conturilor si drepturilor verificata pe server; manual Ajutor actualizat.",
- "pachet": "pachete/0.139.bin",
- "sha256": "982905c7d8671b616575a48db48d29ccbc3f23f009b8ec9c1e02b1bc93b54468",
- "marime": 3033988,
+ "versiune": "0.140",
+ "descriere": "Aprobari temporare limitate la cele sapte fluxuri stabilite; eliminata vanzarea fara confirmarea casei; manual actualizat.",
+ "pachet": "pachete/0.140.bin",
+ "sha256": "82f67a2b09329ec6f21eae187eec3e726d4828db7afd0ac628ee75ec0d2353ab",
+ "marime": 3520836,
  "catre": "toti",
- "data": "2026-12-01 22:39",
- "semnatura": "SJ8dnVHCgqQfZd0C8OlSzkim764sEF+6CKl0BMmiabNSiQ8AmwaxxSwfb3LgVyFHCQF30618aLDac3M/mvM9Dg=="
+ "data": "2026-12-01 23:03",
+ "semnatura": "s0jtQfSuBrexgrBOFUMSsVfxAp/izFjHD2SzrcCIIqtKFL9R7z6NDCQ6MToZ9YBJLbR6l8h3cis6lVKy4iJFBg=="
 }
