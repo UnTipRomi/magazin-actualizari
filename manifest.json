@@ -1,10 +1,10 @@
 {
- "versiune": "0.125",
- "descriere": "Corectii Fisco si POS: validarea bonului si scaderea stocului pe server, anularea informativa dupa POS, protectie la aprobari concurente si reluare sigura a operatiunilor confirmate ca netiparite.",
- "pachet": "pachete/0.125.bin",
- "sha256": "ea71855cf2a7215b361281d5c1ac971e542ccb077373ebf300cfe257eacd6d8b",
- "marime": 3008389,
+ "versiune": "0.126",
+ "descriere": "MagazinPosHelper se activeaza implicit pe Client; pe Server + Client ramane dezactivat. Bifa Client poate fi comutata fara repornire.",
+ "pachet": "pachete/0.126.bin",
+ "sha256": "ab4dc6db9994aa9fa61890edffcf18cae6e7f225fbef7f1c0561736e95fffc27",
+ "marime": 3008993,
  "catre": "toti",
- "data": "2026-12-01 10:36",
- "semnatura": "2trQgMey4zKND+Mncbe+M+UxPhH1HCzqPws8tAKEybe4ef8Leb4UIJqHdYiFWxR3AxEbbIvROXDFbVGTMt1KDQ=="
+ "data": "2026-12-01 11:36",
+ "semnatura": "QcZ8MpCXpwuRZS1WB7ADgqupJU4LMz5iAeB7XuIDTv9pzr06Xk3UThUu2TZwgSS5kqyVUYbfY3lGJQjaS2aqDA=="
 }
