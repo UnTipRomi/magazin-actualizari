@@ -1,10 +1,10 @@
 {
- "versiune": "0.129",
- "descriere": "Manual Ajutor completat cu regulile raportului de stoc (prag inclusiv, stoc zero, locatii WMS) si explicatiile detaliate pentru rezultatele Ajutor → Diagnostic.",
- "pachet": "pachete/0.129.bin",
- "sha256": "fc21bc7b804f79d0903d658228bf1f6b5ffc36ec92f6d59c2f17b7fa63b6a2da",
- "marime": 3015635,
+ "versiune": "0.130",
+ "descriere": "Diagnostic: buton contextual deschide ecranul MAGAZIN relevant, daca este sigur si permis; nu modifica setari. Manualul explica destinatiile si regulile de acces.",
+ "pachet": "pachete/0.130.bin",
+ "sha256": "6de7dc96017e39816b88796fce9053a96c2a02830b42316bd6e0f39b5006f2b1",
+ "marime": 3016362,
  "catre": "toti",
- "data": "2026-12-01 12:55",
- "semnatura": "6FwbgopoDPPV/AwQwaZHo3wZ5jEDKTB1iYrMCE2oRLlvRlQXtx8ESkpkewsHkFLChqAksnhQOoGLGP4AxqUdCA=="
+ "data": "2026-12-01 13:23",
+ "semnatura": "wbfQn3XIOK9nJ2mZw9lc1sd6KHdX7HJq0Qs1IxprGWAP8TBsyFlPY2ZuWXPtcoaFYjSHHYbPPY0U1XshvEIQCA=="
 }
