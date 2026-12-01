@@ -1,10 +1,10 @@
 {
- "versiune": "0.135",
- "descriere": "La prima pornire pe server, confirmarea firmei dintr-o baza MAGAZIN existenta; oprire fara modificari la refuz; actualizare manual.",
- "pachet": "pachete/0.135.bin",
- "sha256": "adf395a5fffac0f62c5aa2ec7d5d61078cc259e659f49a1e380d62027b2807e9",
- "marime": 3023883,
+ "versiune": "0.136",
+ "descriere": "Ajutor simplificat: aspectul programului este in Setari; versiunea si rolul, verificarea manuala a actualizarilor si starea Jobs sunt reunite in Diagnostic. Jobs clarifica faptul ca programarea salveaza local, separat de copia zilnica in cloud.",
+ "pachet": "pachete/0.136.bin",
+ "sha256": "38c717839da53274114c1e1875b1ac1ef4a1530fda2db069081e7a080f914cb9",
+ "marime": 3025078,
  "catre": "toti",
- "data": "2026-12-01 16:51",
- "semnatura": "vIAa0MX9UTYfV0y3ccdxL5vKpuIWjB5C3ALNf6tvNMHs2nIXgt3wet9jda7E09u14X45rEx047dZs4iqMZSuAA=="
+ "data": "2026-12-01 17:40",
+ "semnatura": "zecQavec7YGW5I6X5rpZDBQOOmJ9GohRk7TAnvftoo4/5ORaeqYFOyYJfa36+/UpHlS7GO+j7wpyIwxnQJwvAw=="
 }
