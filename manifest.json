@@ -1,10 +1,10 @@
 {
- "versiune": "0.126",
- "descriere": "MagazinPosHelper se activeaza implicit pe Client; pe Server + Client ramane dezactivat. Bifa Client poate fi comutata fara repornire.",
- "pachet": "pachete/0.126.bin",
- "sha256": "ab4dc6db9994aa9fa61890edffcf18cae6e7f225fbef7f1c0561736e95fffc27",
- "marime": 3008993,
+ "versiune": "0.127",
+ "descriere": "Ajutor → Diagnostic: stare, constatare si sugestii pentru server, baza de date, copii, licenta, actualizari, WMS si Fisco; nu modifica date. Rapoarte → Atentionari stoc: prag minim, stoc epuizat, fara locatie WMS/NEALOCAT, cautare, tiparire si export CSV.",
+ "pachet": "pachete/0.127.bin",
+ "sha256": "e5e720d87952ce9801197bcdef315171a61dec02579699e2053141ed91e87b34",
+ "marime": 3014879,
  "catre": "toti",
- "data": "2026-12-01 11:36",
- "semnatura": "QcZ8MpCXpwuRZS1WB7ADgqupJU4LMz5iAeB7XuIDTv9pzr06Xk3UThUu2TZwgSS5kqyVUYbfY3lGJQjaS2aqDA=="
+ "data": "2026-12-01 12:49",
+ "semnatura": "l4yAFSgvcO1BIBERIPasP0Mii4CyggapIVI+BsBgYKvkpVOX0hH2R7C8cr4MGJ5CfVtx2sv3Yuzvxyfycmx2Dw=="
 }
