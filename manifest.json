@@ -1,10 +1,10 @@
 {
- "versiune": "0.130",
- "descriere": "Diagnostic: buton contextual deschide ecranul MAGAZIN relevant, daca este sigur si permis; nu modifica setari. Manualul explica destinatiile si regulile de acces.",
- "pachet": "pachete/0.130.bin",
- "sha256": "6de7dc96017e39816b88796fce9053a96c2a02830b42316bd6e0f39b5006f2b1",
- "marime": 3016362,
+ "versiune": "0.131",
+ "descriere": "Copii locale: rotatie cu maximum 3 copii, verificare inainte de eliminarea celei mai vechi. Copia lunara separata se creeaza dupa inchiderea reusita a lunii si se inlocuieste numai dupa verificarea noii copii. Setari si manual actualizate.",
+ "pachet": "pachete/0.131.bin",
+ "sha256": "e79d48b0212db8757674a7b88cc16b086caeb0ec206544038061553cf4d77e83",
+ "marime": 3017519,
  "catre": "toti",
- "data": "2026-12-01 13:23",
- "semnatura": "wbfQn3XIOK9nJ2mZw9lc1sd6KHdX7HJq0Qs1IxprGWAP8TBsyFlPY2ZuWXPtcoaFYjSHHYbPPY0U1XshvEIQCA=="
+ "data": "2026-12-01 15:34",
+ "semnatura": "EiQspJcqe5DAwDRmhC8YgSZRgZMOcZCILUcWxLhZxlEUJ42j2U8jzo1beWZSDM/cGD8X4LljFeGpw+nI3OlECw=="
 }
