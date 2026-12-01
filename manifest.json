@@ -1,10 +1,10 @@
 {
- "versiune": "0.131",
- "descriere": "Copii locale: rotatie cu maximum 3 copii, verificare inainte de eliminarea celei mai vechi. Copia lunara separata se creeaza dupa inchiderea reusita a lunii si se inlocuieste numai dupa verificarea noii copii. Setari si manual actualizate.",
- "pachet": "pachete/0.131.bin",
- "sha256": "e79d48b0212db8757674a7b88cc16b086caeb0ec206544038061553cf4d77e83",
- "marime": 3017519,
+ "versiune": "0.132",
+ "descriere": "Copii de siguranta: rotatie locala de maximum 3 copii verificate; copie lunara separata dupa inchiderea reusita a lunii; recunoastere si restaurare copii MAGAZIN mai vechi.",
+ "pachet": "pachete/0.132.bin",
+ "sha256": "f9e02c174775860c6d3f4763569b5b808e28fe870d4446f98788173d12aedf51",
+ "marime": 3017766,
  "catre": "toti",
- "data": "2026-12-01 15:34",
- "semnatura": "EiQspJcqe5DAwDRmhC8YgSZRgZMOcZCILUcWxLhZxlEUJ42j2U8jzo1beWZSDM/cGD8X4LljFeGpw+nI3OlECw=="
+ "data": "2026-12-01 15:38",
+ "semnatura": "lzZlRKHzZ66xhPhD9RBbVCsttCeFZ3fQvOIM3Srk4RAwuOrTWSjzmOztzOL8iDqwlinXyhA8zUb5A+CrOrruDg=="
 }
