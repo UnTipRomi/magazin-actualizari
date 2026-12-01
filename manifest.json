@@ -1,10 +1,10 @@
 {
- "versiune": "0.121",
- "descriere": "Flux Fisco pe statia desemnata, coada persistenta pentru bonuri si POS, confirmare si scadere stoc numai dupa validarea bonului; mesaje pentru asteptare, eroare si abandonare.",
- "pachet": "pachete/0.121.bin",
- "sha256": "0317333d7c785f1bb48b1eb77e3bdefca9d9d3c637679262de7125ef5a4e38f6",
- "marime": 318275,
+ "versiune": "0.125",
+ "descriere": "Corectii Fisco si POS: validarea bonului si scaderea stocului pe server, anularea informativa dupa POS, protectie la aprobari concurente si reluare sigura a operatiunilor confirmate ca netiparite.",
+ "pachet": "pachete/0.125.bin",
+ "sha256": "ea71855cf2a7215b361281d5c1ac971e542ccb077373ebf300cfe257eacd6d8b",
+ "marime": 3008389,
  "catre": "toti",
- "data": "2026-11-30 00:52",
- "semnatura": "7ootrpyCiU81k64HzGe2IX0CQlH65fTJPU6FVxxLEjHkwLGdNA3vE6JC3KV2W8Oq+9en/M/3H0d0BKUchbFnBQ=="
+ "data": "2026-12-01 10:36",
+ "semnatura": "2trQgMey4zKND+Mncbe+M+UxPhH1HCzqPws8tAKEybe4ef8Leb4UIJqHdYiFWxR3AxEbbIvROXDFbVGTMt1KDQ=="
 }
