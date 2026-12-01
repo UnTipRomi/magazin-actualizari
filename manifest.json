@@ -1,10 +1,10 @@
 {
- "versiune": "0.136",
- "descriere": "Ajutor simplificat: aspectul programului este in Setari; versiunea si rolul, verificarea manuala a actualizarilor si starea Jobs sunt reunite in Diagnostic. Jobs clarifica faptul ca programarea salveaza local, separat de copia zilnica in cloud.",
- "pachet": "pachete/0.136.bin",
- "sha256": "38c717839da53274114c1e1875b1ac1ef4a1530fda2db069081e7a080f914cb9",
- "marime": 3025078,
+ "versiune": "0.137",
+ "descriere": "Meniul Lucrari reuneste Lucrari (deviz) si Revizii. Jurnal aprobari se deschide din Utilizatori si drepturi. Drepturile existente raman neschimbate.",
+ "pachet": "pachete/0.137.bin",
+ "sha256": "f74340b6c0b0fb3f2b0d066e0bcf465edf00671d20b6766be241cb86f57376e8",
+ "marime": 3025354,
  "catre": "toti",
- "data": "2026-12-01 17:40",
- "semnatura": "zecQavec7YGW5I6X5rpZDBQOOmJ9GohRk7TAnvftoo4/5ORaeqYFOyYJfa36+/UpHlS7GO+j7wpyIwxnQJwvAw=="
+ "data": "2026-12-01 18:00",
+ "semnatura": "qmPRYMML1crGUqmnlDBmScDw8tVTw0pzyt69W5zZUQ1ym3CkjHYUGi7s9x8ehgStCUvCy/YMW+nejOyUT2beAQ=="
 }
