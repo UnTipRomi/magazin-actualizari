@@ -1,10 +1,10 @@
 {
- "versiune": "0.137",
- "descriere": "Meniul Lucrari reuneste Lucrari (deviz) si Revizii. Jurnal aprobari se deschide din Utilizatori si drepturi. Drepturile existente raman neschimbate.",
- "pachet": "pachete/0.137.bin",
- "sha256": "f74340b6c0b0fb3f2b0d066e0bcf465edf00671d20b6766be241cb86f57376e8",
- "marime": 3025354,
+ "versiune": "0.139",
+ "descriere": "Logare cu functie preluata din cont; creare unica a administratorului initial pe Server + Client; administrarea conturilor si drepturilor verificata pe server; manual Ajutor actualizat.",
+ "pachet": "pachete/0.139.bin",
+ "sha256": "982905c7d8671b616575a48db48d29ccbc3f23f009b8ec9c1e02b1bc93b54468",
+ "marime": 3033988,
  "catre": "toti",
- "data": "2026-12-01 18:00",
- "semnatura": "qmPRYMML1crGUqmnlDBmScDw8tVTw0pzyt69W5zZUQ1ym3CkjHYUGi7s9x8ehgStCUvCy/YMW+nejOyUT2beAQ=="
+ "data": "2026-12-01 22:39",
+ "semnatura": "SJ8dnVHCgqQfZd0C8OlSzkim764sEF+6CKl0BMmiabNSiQ8AmwaxxSwfb3LgVyFHCQF30618aLDac3M/mvM9Dg=="
 }
