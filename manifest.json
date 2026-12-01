@@ -1,10 +1,10 @@
 {
- "versiune": "0.133",
- "descriere": "Backup zilnic cloud separat pe firma, cu verificare si rotatie per firma; Diagnostic verifica distinct copiile locale si cloud. Copiile locale si lunare isi pastreaza regulile.",
- "pachet": "pachete/0.133.bin",
- "sha256": "ae8903c0f03da3658cf39ba9ca2efd007b587ddf16881c1a0033bc7124b434ae",
- "marime": 3020631,
+ "versiune": "0.134",
+ "descriere": "Restaurarea copiilor afiseaza firma si codul fiscal si cere confirmare explicita daca firma difera; verificare aplicata si pe server. Manualul Ajutor a fost actualizat.",
+ "pachet": "pachete/0.134.bin",
+ "sha256": "29f6c62492370e16de1fedebf7b608f29718ff8af3945d07e0e2272759c659f8",
+ "marime": 3021973,
  "catre": "toti",
- "data": "2026-12-01 16:05",
- "semnatura": "0AivFljsX0+hB72jRK5kjdPfVWpZ4gJ9TazXLI1q47X0q0qMgI1nWBkq2wQjdsNARPcbIFqK/Q3eBA+T4rePDQ=="
+ "data": "2026-12-01 16:23",
+ "semnatura": "I5f2TfsZ3JHwWgw1dCDVUIbqEaExvkt7fexj71zr+PYZ5hcyRl2I4K/bJKXmaqWXsjgNiqbeAPBadCRUlopOAA=="
 }
