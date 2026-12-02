@@ -1,10 +1,10 @@
 {
- "versiune": "0.140",
- "descriere": "Aprobari temporare limitate la cele sapte fluxuri stabilite; eliminata vanzarea fara confirmarea casei; manual actualizat.",
- "pachet": "pachete/0.140.bin",
- "sha256": "9c9f55d8c0b68919369b54c848b925a5fb64fce727ece61fba283e2ed7524b29",
- "marime": 3520853,
+ "versiune": "0.141",
+ "descriere": "Setări simplificate pentru stație și casa de marcat. Verificarea Fisco oferă continuare după 10 secunde și continuă automat după 20 de secunde. Manualul din Ajutor actualizat.",
+ "pachet": "pachete/0.141.bin",
+ "sha256": "4b940e192d391f1ba5131286c45144af3c386e58b05016bec06587823d571bdc",
+ "marime": 3530636,
  "catre": "toti",
- "data": "2026-12-01 23:05",
- "semnatura": "4cMtTKfLPDA23vYLs/kFcPXta5NhjD68PkIOSFIH9YMtTEASv+WuZYZCpLWyQRqkEkMmzlbe4uoxI3UNGVGjBQ=="
+ "data": "2026-12-03 00:44",
+ "semnatura": "LP/LtkZ4hJug+2CMVcxbOJWove5usagqfKz7MEsI+Go8z3a6h0SQY09ptGxiklKQkgm18/nWTqlOuUwgzwR+AA=="
 }
