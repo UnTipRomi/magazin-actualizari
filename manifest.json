@@ -1,10 +1,10 @@
 {
- "versiune": "0.142",
- "descriere": "MAGAZIN 0.142 - actualizare documente in lucru, statii Client fara casa, raport pe casier, transfer FIFO, reevaluari, comenzi furnizor, e-mail PDF si finalizare fiscala a lucrarilor.",
- "pachet": "pachete/0.142.bin",
- "sha256": "9e61ef92d2b59ac6e4a9a1552fc4d8d9bac377e584edd2628c36b826da46a134",
- "marime": 3054233,
+ "versiune": "0.143",
+ "descriere": "MAGAZIN 0.143 - corectii actualizare si retur, cautare fiscala, avize nefacturate, NIR asociat si manual actualizat.",
+ "pachet": "pachete/0.143.bin",
+ "sha256": "99c521ec34174f491c4d62bbfd354251365dda5e72238994fec14880ea615bea",
+ "marime": 3055897,
  "catre": "toti",
- "data": "2026-12-05 09:13",
- "semnatura": "TKnUwTAxmO9n21oDRRMlfi0tL/9BYWHPMvKtFi0yZBa7Mu0pyIEqI2yaPq+KNx06Bp6u3n3IcysGm7mtiMACAQ=="
+ "data": "2026-12-05 13:13",
+ "semnatura": "cs/pXbxG37WG2gtDOKAkfC+cvI6wLjMfP+hAxEVhKMRzdYga/ix9LZKwyPgrNJWHGcsGWtNHRx5haf3eo+asBw=="
 }
