@@ -1,10 +1,10 @@
 {
- "versiune": "0.146",
- "descriere": "Bon nou: F8 șterge produsul selectat, Esc încasează în numerar, Ctrl+F1 deschide plata cu cardul. Discountul se recalculează la scanare. Butoane și manual actualizate.",
- "pachet": "pachete/0.146.bin",
- "sha256": "35178a5a4f87559b86e92dbbd5ad9a2bd3767bcdb2c6c2e4e03eec825788d53e",
- "marime": 3135769,
+ "versiune": "0.147",
+ "descriere": "Bon nou: Tab trece din căutare la cantitatea din stoc. Lista bonului este doar pentru afișare, iar F7 scoate produsul selectat. Navigare cu săgețile, panou de plată mai îngust și manual actualizat.",
+ "pachet": "pachete/0.147.bin",
+ "sha256": "fbdc222f50cee39a1d6b9ec3693642ce08ac1241ddabf63a45e51c5d9a5caafd",
+ "marime": 3137491,
  "catre": "toti",
- "data": "2026-12-05 20:38",
- "semnatura": "s2xhhZCG1gZALEf6DZq5ReOY2M+gFbsQDQJGFxkkklMeRUI1KqW+asaF8Lk3EpXdKCHLjWKLCZnbgKe5/zU5AA=="
+ "data": "2026-12-05 21:31",
+ "semnatura": "NtMYCRsLTgw24xKJK2X2yfanlfyYDJos4s1ShA1L06TMA0S9FujQ5KfBguPA4F92qC/inAgtBDZEg47Jzv9hCA=="
 }
