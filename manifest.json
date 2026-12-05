@@ -1,10 +1,10 @@
 {
- "versiune": "0.145",
- "descriere": "Cantitate inițială zero, scanare cu adăugare automată pe bon și afișarea primei expirări. Defalcare TVA în fereastra de încasare. Diagnostic și manual actualizate.",
- "pachet": "pachete/0.145.bin",
- "sha256": "7f0151f7235b7edd8fcc86fdf26f779a703537db8f3ba0e5186059a27b9b6c21",
- "marime": 3134817,
+ "versiune": "0.146",
+ "descriere": "Bon nou: F8 șterge produsul selectat, Esc încasează în numerar, Ctrl+F1 deschide plata cu cardul. Discountul se recalculează la scanare. Butoane și manual actualizate.",
+ "pachet": "pachete/0.146.bin",
+ "sha256": "35178a5a4f87559b86e92dbbd5ad9a2bd3767bcdb2c6c2e4e03eec825788d53e",
+ "marime": 3135769,
  "catre": "toti",
- "data": "2026-12-05 19:53",
- "semnatura": "L4VEG4hjx3LMX32jummc9kDVBSva5ARmu24NFyRf/4aMacCrHfO3WS9YNVraKoWewnzxS6kI15ClB9Mb2EVsCQ=="
+ "data": "2026-12-05 20:38",
+ "semnatura": "s2xhhZCG1gZALEf6DZq5ReOY2M+gFbsQDQJGFxkkklMeRUI1KqW+asaF8Lk3EpXdKCHLjWKLCZnbgKe5/zU5AA=="
 }
