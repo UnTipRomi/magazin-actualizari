@@ -1,10 +1,10 @@
 {
- "versiune": "0.144",
- "descriere": "Bon nou cu stoc live și căutare în bara albastră. Încasare în două etape, cu Enter sau mouse, și plăți mixte. Manual actualizat.",
- "pachet": "pachete/0.144.bin",
- "sha256": "d6064420a414a646e544552b2ad701619d6dc5532b8ef2385013f931fb88bf8a",
- "marime": 3073654,
+ "versiune": "0.145",
+ "descriere": "Cantitate inițială zero, scanare cu adăugare automată pe bon și afișarea primei expirări. Defalcare TVA în fereastra de încasare. Diagnostic și manual actualizate.",
+ "pachet": "pachete/0.145.bin",
+ "sha256": "7f0151f7235b7edd8fcc86fdf26f779a703537db8f3ba0e5186059a27b9b6c21",
+ "marime": 3134817,
  "catre": "toti",
- "data": "2026-12-05 18:08",
- "semnatura": "fwiqq0h5o6zGBdWgkTGpaAP1Tf2B8zEDiO90ia7fhrlwjRnI3i8hU1yRpO3JiBXoublY7vl20Nk0lmMzjDVTAA=="
+ "data": "2026-12-05 19:53",
+ "semnatura": "L4VEG4hjx3LMX32jummc9kDVBSva5ARmu24NFyRf/4aMacCrHfO3WS9YNVraKoWewnzxS6kI15ClB9Mb2EVsCQ=="
 }
