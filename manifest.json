@@ -1,10 +1,10 @@
 {
- "versiune": "0.149",
- "descriere": "",
- "pachet": "pachete/0.149.bin",
- "sha256": "5f79f98b1afb468276ee31fd104a4988cc9a3335e090f5d0ba2ffbe7e3825ecf",
- "marime": 3147725,
+ "versiune": "0.150",
+ "descriere": "Gateway între locații: avize, preluare în NIR și stocuri pe locații, inclusiv Shift+F10 din bon. Trimitere PDF pe e-mail din fișa partenerului, inventare, rapoartele TVA și SGR și comenzile către furnizori. Manual actualizat.",
+ "pachet": "pachete/0.150.bin",
+ "sha256": "4d59b0b340f2d5f62aacb0d9611d8cff4867685638eedaa834564f180c433c97",
+ "marime": 3179264,
  "catre": "toti",
- "data": "2026-12-06 15:48",
- "semnatura": "2C8Ff5LpJMdx6mqNVisWj7cvp51Ttke5KT/6N1EI+BlQRnFdejPmhBjcMaTjIs/t0E9Z//Jv8BfKZDavEGfnBQ=="
+ "data": "2026-12-06 22:43",
+ "semnatura": "n9NIQ9s1BZDQEA+1uuUnuYWXLznSi/Hi4TJ3tSsxRMGSxnW5pQRLlTY0g+nMm8cSrJ3Qb3kNcy5iRGVn6emdCQ=="
 }
