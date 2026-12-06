@@ -1,10 +1,10 @@
 {
- "versiune": "0.147",
- "descriere": "Bon nou: Tab trece din căutare la cantitatea din stoc. Lista bonului este doar pentru afișare, iar F7 scoate produsul selectat. Navigare cu săgețile, panou de plată mai îngust și manual actualizat.",
- "pachet": "pachete/0.147.bin",
- "sha256": "fbdc222f50cee39a1d6b9ec3693642ce08ac1241ddabf63a45e51c5d9a5caafd",
- "marime": 3137491,
+ "versiune": "0.148",
+ "descriere": "Rapoarte grupate și Stoc fără vânzări. Resetare contoare pentru seriile documentelor, Diagnostic în Despre program și rolul Service. Manual actualizat.",
+ "pachet": "pachete/0.148.bin",
+ "sha256": "f9f494870a951e829204185de462d711e849c2a31ca60403d85d35e8e2bab90f",
+ "marime": 3141052,
  "catre": "toti",
- "data": "2026-12-05 21:31",
- "semnatura": "NtMYCRsLTgw24xKJK2X2yfanlfyYDJos4s1ShA1L06TMA0S9FujQ5KfBguPA4F92qC/inAgtBDZEg47Jzv9hCA=="
+ "data": "2026-12-06 10:13",
+ "semnatura": "3TWuXiB8JXfnIYX30jed9YSZX6RQPl4YBOosJBpmK83YQUCEBf4jJ8xKaHUMTSc7vPvpdQO7lrEDXZ/n+T7ABA=="
 }
