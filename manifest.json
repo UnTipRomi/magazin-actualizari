@@ -1,10 +1,10 @@
 {
- "versiune": "0.148",
- "descriere": "Rapoarte grupate și Stoc fără vânzări. Resetare contoare pentru seriile documentelor, Diagnostic în Despre program și rolul Service. Manual actualizat.",
- "pachet": "pachete/0.148.bin",
- "sha256": "f9f494870a951e829204185de462d711e849c2a31ca60403d85d35e8e2bab90f",
- "marime": 3141052,
+ "versiune": "0.149",
+ "descriere": "",
+ "pachet": "pachete/0.149.bin",
+ "sha256": "5f79f98b1afb468276ee31fd104a4988cc9a3335e090f5d0ba2ffbe7e3825ecf",
+ "marime": 3147725,
  "catre": "toti",
- "data": "2026-12-06 10:13",
- "semnatura": "3TWuXiB8JXfnIYX30jed9YSZX6RQPl4YBOosJBpmK83YQUCEBf4jJ8xKaHUMTSc7vPvpdQO7lrEDXZ/n+T7ABA=="
+ "data": "2026-12-06 15:48",
+ "semnatura": "2C8Ff5LpJMdx6mqNVisWj7cvp51Ttke5KT/6N1EI+BlQRnFdejPmhBjcMaTjIs/t0E9Z//Jv8BfKZDavEGfnBQ=="
 }
