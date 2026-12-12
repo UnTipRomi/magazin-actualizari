@@ -1,10 +1,10 @@
 {
- "versiune": "0.150",
- "descriere": "Gateway între locații: avize, preluare în NIR și stocuri pe locații, inclusiv Shift+F10 din bon. Trimitere PDF pe e-mail din fișa partenerului, inventare, rapoartele TVA și SGR și comenzile către furnizori. Manual actualizat.",
- "pachet": "pachete/0.150.bin",
- "sha256": "4d59b0b340f2d5f62aacb0d9611d8cff4867685638eedaa834564f180c433c97",
- "marime": 3179264,
+ "versiune": "0.151",
+ "descriere": "MAGAZIN 0.151 ERP complet: vânzări și stocuri, achiziții și profitabilitate, transferuri, produse, prețuri și promoții centralizate. Manualul din Ajutor include ERP I–III.",
+ "pachet": "pachete/0.151.bin",
+ "sha256": "28cd25b0aa248b56caca2c9fff74baa10a60328f1104ac9aa640f263d3b77943",
+ "marime": 3275536,
  "catre": "toti",
- "data": "2026-12-06 22:43",
- "semnatura": "n9NIQ9s1BZDQEA+1uuUnuYWXLznSi/Hi4TJ3tSsxRMGSxnW5pQRLlTY0g+nMm8cSrJ3Qb3kNcy5iRGVn6emdCQ=="
+ "data": "2026-12-12 19:16",
+ "semnatura": "YmKQoBC0z5cGAgiupOlAj6gx+LZYGa5LAMb2C4kMwoH6WbqLie8HWAkRfjle9yMJ/3q6DzcOKTVktqcbfBlVAg=="
 }
