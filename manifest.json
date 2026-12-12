@@ -1,10 +1,10 @@
 {
- "versiune": "0.151",
- "descriere": "MAGAZIN 0.151 ERP complet: vânzări și stocuri, achiziții și profitabilitate, transferuri, produse, prețuri și promoții centralizate. Manualul din Ajutor include ERP I–III.",
- "pachet": "pachete/0.151.bin",
- "sha256": "28cd25b0aa248b56caca2c9fff74baa10a60328f1104ac9aa640f263d3b77943",
- "marime": 3275536,
+ "versiune": "0.152",
+ "descriere": "MAGAZIN 0.152. Corectii pentru bonuri, facturi, incasari si stoc. ERP pentru sediu. Legaturi MAGAZIN, Gateway, ERP si WMS pe HTTP. Import NIR din PDF, JPEG si CSV, cu verificare TVA si mesaj pentru completare manuala.",
+ "pachet": "pachete/0.152.bin",
+ "sha256": "10dd38715dd7054d178c19f8952bb707c802c84f8ecc647b685938fd80277e8e",
+ "marime": 3278155,
  "catre": "toti",
- "data": "2026-12-12 19:16",
- "semnatura": "YmKQoBC0z5cGAgiupOlAj6gx+LZYGa5LAMb2C4kMwoH6WbqLie8HWAkRfjle9yMJ/3q6DzcOKTVktqcbfBlVAg=="
+ "data": "2026-12-12 23:11",
+ "semnatura": "e2yXogpTNQBT2q1Eeh8yPfUVJ9d3CjgY73uXRc0tekHiR9ndSl6CwsvQDlF24JaR7QU6nw2JTFn8lHp1p82cAQ=="
 }
