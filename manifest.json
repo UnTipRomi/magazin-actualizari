@@ -1,10 +1,10 @@
 {
- "versiune": "0.152",
- "descriere": "MAGAZIN 0.152. Corectii pentru bonuri, facturi, incasari si stoc. ERP pentru sediu. Legaturi MAGAZIN, Gateway, ERP si WMS pe HTTP. Import NIR din PDF, JPEG si CSV, cu verificare TVA si mesaj pentru completare manuala.",
- "pachet": "pachete/0.152.bin",
- "sha256": "10dd38715dd7054d178c19f8952bb707c802c84f8ecc647b685938fd80277e8e",
- "marime": 3278155,
+ "versiune": "0.153",
+ "descriere": "MAGAZIN 0.153 corecteaza repornirea dupa actualizare din 0.151. Include remedierile din 0.152 pentru documente, stoc, ERP si importul NIR din PDF, JPEG si CSV.",
+ "pachet": "pachete/0.153.bin",
+ "sha256": "3c666147e2222e815483ff8d8cd7e8dc15f66e184d4f79acc23a8bc3002679c8",
+ "marime": 3278536,
  "catre": "toti",
- "data": "2026-12-12 23:11",
- "semnatura": "e2yXogpTNQBT2q1Eeh8yPfUVJ9d3CjgY73uXRc0tekHiR9ndSl6CwsvQDlF24JaR7QU6nw2JTFn8lHp1p82cAQ=="
+ "data": "2026-12-12 23:40",
+ "semnatura": "BHBEB+j12nQeICikkyUIXoo6j8RGv/jUdMCUSTeSzByDPSALjvrNBeWG5qcbKIJlmUks27cX8kh5WLeW5h08DA=="
 }
