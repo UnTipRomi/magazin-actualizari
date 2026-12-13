@@ -1,10 +1,10 @@
 {
- "versiune": "0.156",
- "descriere": "MAGAZIN 0.156: aspect nou, fara schimbari de functii. Meniuri si ferestre rotunjite, butoane principale albastre, tabele aerisite, stari colorate (ciorna, salvat, anulat), carduri la rapoarte si ERP. Bonul si tastele raman la fel. Manual cu capturi noi.",
- "pachet": "pachete/0.156.bin",
- "sha256": "cbf19802ca843b60553753b356672d613b6e7b5acb8ff5329a107b8336dbe472",
- "marime": 3302021,
+ "versiune": "0.157",
+ "descriere": "MAGAZIN 0.157: in meniuri, randul selectat este incadrat de paranteze albastre in ambele parti.",
+ "pachet": "pachete/0.157.bin",
+ "sha256": "fb958e151c5c33fff5fd82bb87389730bb7be4603b59a492c42f8face5b86eb6",
+ "marime": 3302226,
  "catre": "toti",
- "data": "2026-12-13 18:20",
- "semnatura": "uqRvwtDk8HLoRJEUevJGIycSkZASGFyweggwaQ0aXIXfo/x4WKiZAcsW3apANWEg3mvJbCyW8ezPOYx7q742AA=="
+ "data": "2026-12-13 18:28",
+ "semnatura": "iDmWZQrpq4Bvq33iCqNMU9rhUjkF7helTdqkyA5pfTY5aKFAyn5OzgsqCIB2obTNjqgu6Q9pXU3PrEchmCH6AA=="
 }
