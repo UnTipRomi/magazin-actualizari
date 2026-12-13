@@ -1,10 +1,10 @@
 {
- "versiune": "0.157",
- "descriere": "MAGAZIN 0.157: in meniuri, randul selectat este incadrat de paranteze albastre in ambele parti.",
- "pachet": "pachete/0.157.bin",
- "sha256": "fb958e151c5c33fff5fd82bb87389730bb7be4603b59a492c42f8face5b86eb6",
- "marime": 3302226,
+ "versiune": "0.158",
+ "descriere": "MAGAZIN 0.158: dupa actualizare sau la o noua pornire, fereastra programului se deschide pe tot ecranul (nu mai ramane mica).",
+ "pachet": "pachete/0.158.bin",
+ "sha256": "5ad8ae84aaa7e99cafe2b010cd45da4af0c7ea8afe7bcbe932a39fe0f3bb4f86",
+ "marime": 3302473,
  "catre": "toti",
- "data": "2026-12-13 18:28",
- "semnatura": "iDmWZQrpq4Bvq33iCqNMU9rhUjkF7helTdqkyA5pfTY5aKFAyn5OzgsqCIB2obTNjqgu6Q9pXU3PrEchmCH6AA=="
+ "data": "2026-12-13 19:27",
+ "semnatura": "M4D0tTbmTrCww4h8wS+gMTJyCV+Ege8GsIH6grWwszptfM0Q/3/U2PxuKfinfWlzvU6GpQgvPRIiBrBBJ14kBQ=="
 }
