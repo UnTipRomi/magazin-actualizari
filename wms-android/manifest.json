@@ -1,12 +1,12 @@
 {
  "applicationId": "ro.smartcont.wms",
  "pachet_minim": "MAGAZIN+WMS",
- "versionCode": 13,
- "versionName": "1.3",
- "pachet": "wms-android/releases/13.apk",
- "sha256": "4872838f69ede6541932f04bc2769e86a70bea6cad728873b448321369fcb617",
- "marime": 923072,
- "descriere": "Corectie reaprovizionare pe Zebra: scanarea este rutata corect. Sarcina mobila se restaureaza dupa repornire; erorile offline se pot verifica si sterge.",
- "data": "2026-11-29 19:39",
- "semnatura": "mNVHNm5elnw5EyRxSKNF6regYsU9S3KHDUCHIctnrvmDQV42wen5w9lrTJAlsN6B3xETjHlON4GvEbhcykd4Bw=="
+ "versionCode": 15,
+ "versionName": "1.5",
+ "pachet": "wms-android/releases/15.apk",
+ "sha256": "b21c5a87ec370a8065b631ab50c5fcc2f52c62fee05c4244ccb5b22034b76f73",
+ "marime": 933909,
+ "descriere": "WMS Mobile 1.5: conectare prin HTTP fara cod, Cauta server / Adresa server pentru VPN, pastreaza scanarile netrimise.",
+ "data": "2026-12-13 14:23",
+ "semnatura": "lqCVtc8oMgYa7MNc7H5p1NKI3o1ou53UzhTuMO3fk2jAwif/P6ipMKf+eALf6x/fw9iMw0PImG0I0gsM/fT+DQ=="
 }
