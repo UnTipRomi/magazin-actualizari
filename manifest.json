@@ -1,10 +1,10 @@
 {
- "versiune": "0.158",
- "descriere": "MAGAZIN 0.158: dupa actualizare sau la o noua pornire, fereastra programului se deschide pe tot ecranul (nu mai ramane mica).",
- "pachet": "pachete/0.158.bin",
- "sha256": "5ad8ae84aaa7e99cafe2b010cd45da4af0c7ea8afe7bcbe932a39fe0f3bb4f86",
- "marime": 3302473,
+ "versiune": "0.159",
+ "descriere": "MAGAZIN 0.159: submeniurile nu se mai inchid cand muti mouse-ul din meniu spre ele.",
+ "pachet": "pachete/0.159.bin",
+ "sha256": "fda7dfba54c3006837a1dde321c981c3ef1d82f61fa7305aa579d3e438d32606",
+ "marime": 3302648,
  "catre": "toti",
- "data": "2026-12-13 19:27",
- "semnatura": "M4D0tTbmTrCww4h8wS+gMTJyCV+Ege8GsIH6grWwszptfM0Q/3/U2PxuKfinfWlzvU6GpQgvPRIiBrBBJ14kBQ=="
+ "data": "2026-12-13 19:35",
+ "semnatura": "olTr1w/WSh05O4g/Ahx93Xm0Yo6+mb6BEF2f1pCcIQrv0VUGzOVP5pgQDHnubNZzeLFUTljR+R12jFlKJWnMBA=="
 }
