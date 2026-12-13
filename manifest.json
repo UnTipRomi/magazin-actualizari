@@ -1,10 +1,10 @@
 {
- "versiune": "0.162",
- "descriere": "Vendo Software 0.162: scurtatura si fereastra folosesc sigla noua dintr-un fisier nou, ca Windows sa nu mai arate iconita veche M.",
- "pachet": "pachete/0.162.bin",
- "sha256": "37713c8ddb6da4e63b702726137899edda54ac3c244535b2883c00ce9adeb69b",
- "marime": 3307448,
+ "versiune": "0.163",
+ "descriere": "Vendo Software 0.163: manualul are numele nou in bara de sus si notele pentru 0.162-0.163. Verificare completa trecuta.",
+ "pachet": "pachete/0.163.bin",
+ "sha256": "1be87f8c5f16eade9267d7c1dbaf7e7714ca9d2d615aa9c83541bbba5de4899e",
+ "marime": 3307577,
  "catre": "toti",
- "data": "2026-12-13 21:19",
- "semnatura": "rEBp7BgeZ+ZEks9oDithlcI5NoPwBLMUMax9iIpjGoCUrTgIjUTbF91/2aJtgBy54HpPahV/D+zyVyLoR576Bw=="
+ "data": "2026-12-13 22:11",
+ "semnatura": "ppQh/VQ7LPmgUOVGSOfMRCMFIXJH0vsIfbuZNDVhEJ+d8wu5gLJB5vI2vVbdjHRXmDlCJFykHXNuE86g+hbrBg=="
 }
