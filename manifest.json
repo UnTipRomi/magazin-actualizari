@@ -1,10 +1,10 @@
 {
- "versiune": "0.155",
- "descriere": "MAGAZIN 0.155: actualizare si din cale locala (stick USB sau alta unitate), din Ajutor > Actualizare program, cu aceeasi verificare a semnaturii ca prin internet. Licenta se poate incarca dintr-un fisier TXT; se aplica doar daca expira mai tarziu. Manual actualizat.",
- "pachet": "pachete/0.155.bin",
- "sha256": "e91212282b789d911996e388fc4171e27e619e00bd7698bb3b8b4e096de9ec16",
- "marime": 3285886,
+ "versiune": "0.156",
+ "descriere": "MAGAZIN 0.156: aspect nou, fara schimbari de functii. Meniuri si ferestre rotunjite, butoane principale albastre, tabele aerisite, stari colorate (ciorna, salvat, anulat), carduri la rapoarte si ERP. Bonul si tastele raman la fel. Manual cu capturi noi.",
+ "pachet": "pachete/0.156.bin",
+ "sha256": "cbf19802ca843b60553753b356672d613b6e7b5acb8ff5329a107b8336dbe472",
+ "marime": 3302021,
  "catre": "toti",
- "data": "2026-12-13 15:45",
- "semnatura": "EleEd2Dn+4vQ7fovZtKUR76EycFw4IOvBSGW2L+FkvSzRodgOTd3UF3X1qc9dMd9N+B/u6DQamnxl9ZZsiheCQ=="
+ "data": "2026-12-13 18:20",
+ "semnatura": "uqRvwtDk8HLoRJEUevJGIycSkZASGFyweggwaQ0aXIXfo/x4WKiZAcsW3apANWEg3mvJbCyW8ezPOYx7q742AA=="
 }
