@@ -1,10 +1,10 @@
 {
- "versiune": "0.154",
- "descriere": "",
- "pachet": "pachete/0.154.bin",
- "sha256": "b8becf4b00d9100b7f4bedabd68fbf2814841e9c3ce6e2876017c3c08a6922e9",
- "marime": 3281948,
+ "versiune": "0.155",
+ "descriere": "MAGAZIN 0.155: actualizare si din cale locala (stick USB sau alta unitate), din Ajutor > Actualizare program, cu aceeasi verificare a semnaturii ca prin internet. Licenta se poate incarca dintr-un fisier TXT; se aplica doar daca expira mai tarziu. Manual actualizat.",
+ "pachet": "pachete/0.155.bin",
+ "sha256": "e91212282b789d911996e388fc4171e27e619e00bd7698bb3b8b4e096de9ec16",
+ "marime": 3285886,
  "catre": "toti",
- "data": "2026-12-13 14:19",
- "semnatura": "auB1WkfZImbqa79khn3rRT9ufhFA0O9wJc+RGuejHkz23UBrFG/DIX1H0eenKwQ1lbAh4yjlex6B7HyNltw4Ag=="
+ "data": "2026-12-13 15:45",
+ "semnatura": "EleEd2Dn+4vQ7fovZtKUR76EycFw4IOvBSGW2L+FkvSzRodgOTd3UF3X1qc9dMd9N+B/u6DQamnxl9ZZsiheCQ=="
 }
