@@ -1,12 +1,12 @@
 {
  "applicationId": "ro.smartcont.wms",
  "pachet_minim": "MAGAZIN+WMS",
- "versionCode": 15,
- "versionName": "1.5",
- "pachet": "wms-android/releases/15.apk",
- "sha256": "b21c5a87ec370a8065b631ab50c5fcc2f52c62fee05c4244ccb5b22034b76f73",
- "marime": 933909,
- "descriere": "WMS Mobile 1.5: conectare prin HTTP fara cod, Cauta server / Adresa server pentru VPN, pastreaza scanarile netrimise.",
- "data": "2026-12-13 14:23",
- "semnatura": "lqCVtc8oMgYa7MNc7H5p1NKI3o1ou53UzhTuMO3fk2jAwif/P6ipMKf+eALf6x/fw9iMw0PImG0I0gsM/fT+DQ=="
+ "versionCode": 16,
+ "versionName": "1.6",
+ "pachet": "wms-android/releases/16.apk",
+ "sha256": "7142185ccdb09b9bdc0f190fe9ad460ec2d9997e4a91118ce4d117549193e20c",
+ "marime": 921957,
+ "descriere": "Vendo WMS 1.6: nume nou (Vendo WMS) si sigla noua cu rafturile. Functiile raman la fel.",
+ "data": "2026-12-13 21:01",
+ "semnatura": "CY8xndEHZHjVF9gtZgDEDL5ZSVvZc5L4k2lEf/dKSTXKN5pOcyCsWOR42+gy9bmsRk3dU1TdseFePtMjXsfvDw=="
 }
