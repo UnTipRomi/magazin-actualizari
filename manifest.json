@@ -1,10 +1,10 @@
 {
- "versiune": "0.159",
- "descriere": "MAGAZIN 0.159: submeniurile nu se mai inchid cand muti mouse-ul din meniu spre ele.",
- "pachet": "pachete/0.159.bin",
- "sha256": "fda7dfba54c3006837a1dde321c981c3ef1d82f61fa7305aa579d3e438d32606",
- "marime": 3302648,
+ "versiune": "0.160",
+ "descriere": "Vendo Software 0.160: programul are nume si sigla noua (bonul cu bifa). Functiile, datele si documentele tiparite raman la fel.",
+ "pachet": "pachete/0.160.bin",
+ "sha256": "917bf44347e108239218c22fea6fe825792471d56fe27e8bdf02220c531c2393",
+ "marime": 3286324,
  "catre": "toti",
- "data": "2026-12-13 19:35",
- "semnatura": "olTr1w/WSh05O4g/Ahx93Xm0Yo6+mb6BEF2f1pCcIQrv0VUGzOVP5pgQDHnubNZzeLFUTljR+R12jFlKJWnMBA=="
+ "data": "2026-12-13 20:50",
+ "semnatura": "/5gKVVfL3N+MkdsP7sgtW5fIQ1IlBlG72/Tk1LoDp8G7H2WsG436SV+Xkm0dwmNTP18BNv+nAGd9r5kaoQMQDA=="
 }
