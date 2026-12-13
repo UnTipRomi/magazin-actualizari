@@ -1,10 +1,10 @@
 {
- "versiune": "0.161",
- "descriere": "Vendo Software 0.161: scurtatura de pe desktop si din meniul Start se numeste Vendo Software si are sigla noua; cea veche MAGAZIN este scoasa.",
- "pachet": "pachete/0.161.bin",
- "sha256": "7e7eec78efcd578a698b2bef70dd9b2328c45b20819874a9a198d4f6d6159605",
- "marime": 3286483,
+ "versiune": "0.162",
+ "descriere": "Vendo Software 0.162: scurtatura si fereastra folosesc sigla noua dintr-un fisier nou, ca Windows sa nu mai arate iconita veche M.",
+ "pachet": "pachete/0.162.bin",
+ "sha256": "37713c8ddb6da4e63b702726137899edda54ac3c244535b2883c00ce9adeb69b",
+ "marime": 3307448,
  "catre": "toti",
- "data": "2026-12-13 21:10",
- "semnatura": "8HJM5qdRKqXKRX/0/VGg8aQCxnOJm2a/ytAXJmR5AkWwZ+TlxJrqXlGgyoCbqbvV7a0bJNvRZ2Xpz86PUWbcAw=="
+ "data": "2026-12-13 21:19",
+ "semnatura": "rEBp7BgeZ+ZEks9oDithlcI5NoPwBLMUMax9iIpjGoCUrTgIjUTbF91/2aJtgBy54HpPahV/D+zyVyLoR576Bw=="
 }
