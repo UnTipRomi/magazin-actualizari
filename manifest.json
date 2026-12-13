@@ -1,10 +1,10 @@
 {
- "versiune": "0.153",
- "descriere": "MAGAZIN 0.153 corecteaza repornirea dupa actualizare din 0.151. Include remedierile din 0.152 pentru documente, stoc, ERP si importul NIR din PDF, JPEG si CSV.",
- "pachet": "pachete/0.153.bin",
- "sha256": "3c666147e2222e815483ff8d8cd7e8dc15f66e184d4f79acc23a8bc3002679c8",
- "marime": 3278536,
+ "versiune": "0.154",
+ "descriere": "",
+ "pachet": "pachete/0.154.bin",
+ "sha256": "b8becf4b00d9100b7f4bedabd68fbf2814841e9c3ce6e2876017c3c08a6922e9",
+ "marime": 3281948,
  "catre": "toti",
- "data": "2026-12-12 23:40",
- "semnatura": "BHBEB+j12nQeICikkyUIXoo6j8RGv/jUdMCUSTeSzByDPSALjvrNBeWG5qcbKIJlmUks27cX8kh5WLeW5h08DA=="
+ "data": "2026-12-13 14:19",
+ "semnatura": "auB1WkfZImbqa79khn3rRT9ufhFA0O9wJc+RGuejHkz23UBrFG/DIX1H0eenKwQ1lbAh4yjlex6B7HyNltw4Ag=="
 }
