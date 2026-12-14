@@ -1,10 +1,10 @@
 {
- "versiune": "0.163",
- "descriere": "Vendo Software 0.163: manualul are numele nou in bara de sus si notele pentru 0.162-0.163. Verificare completa trecuta.",
- "pachet": "pachete/0.163.bin",
- "sha256": "1be87f8c5f16eade9267d7c1dbaf7e7714ca9d2d615aa9c83541bbba5de4899e",
- "marime": 3307577,
+ "versiune": "0.164",
+ "descriere": "Vendo Software 0.164: casa din retea afisata corect pe Client; inventarul se deschide din nou; alegerea imprimantei la toate rapoartele; meniul Rapoarte rearanjat; poze produse la bon si in liste; reevaluari cu virgula; transfer la cost; situatie corectie stoc; redenumire Vendo.",
+ "pachet": "pachete/0.164.bin",
+ "sha256": "96c8640993f7566cf76fe400ca2bd49d9ef50f7c0b0fe376ce0109b6b31c8025",
+ "marime": 3312187,
  "catre": "toti",
- "data": "2026-12-13 22:11",
- "semnatura": "ppQh/VQ7LPmgUOVGSOfMRCMFIXJH0vsIfbuZNDVhEJ+d8wu5gLJB5vI2vVbdjHRXmDlCJFykHXNuE86g+hbrBg=="
+ "data": "2026-12-14 21:12",
+ "semnatura": "4eWy2j066Rq7y+/Kpet3asFfig1KB+pPnK49Rkw5VVhlPSRU9Iz+jqYmQtXiuUK9eQUnYk6yoTO9pyd9iVc2AQ=="
 }
