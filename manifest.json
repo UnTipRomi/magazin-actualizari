@@ -1,10 +1,10 @@
 {
- "versiune": "0.164",
- "descriere": "Vendo Software 0.164: casa din retea afisata corect pe Client; inventarul se deschide din nou; alegerea imprimantei la toate rapoartele; meniul Rapoarte rearanjat; poze produse la bon si in liste; reevaluari cu virgula; transfer la cost; situatie corectie stoc; redenumire Vendo.",
- "pachet": "pachete/0.164.bin",
- "sha256": "96c8640993f7566cf76fe400ca2bd49d9ef50f7c0b0fe376ce0109b6b31c8025",
- "marime": 3312187,
+ "versiune": "0.165",
+ "descriere": "Pe bon, cantitatea din Stoc curent se adauga doar cu Enter. La retur pe bon si SGR, daca retragerea nu reuseste, mesajul arata motivul si suma de retras manual. Sumele de retur apar cu virgula. Explicatia de la Imprimante a fost clarificata.",
+ "pachet": "pachete/0.165.bin",
+ "sha256": "23795aeb9b93801775b4382a0eabc937e23998dc900d75976685352fa2fbaa05",
+ "marime": 3312867,
  "catre": "toti",
- "data": "2026-12-14 21:12",
- "semnatura": "4eWy2j066Rq7y+/Kpet3asFfig1KB+pPnK49Rkw5VVhlPSRU9Iz+jqYmQtXiuUK9eQUnYk6yoTO9pyd9iVc2AQ=="
+ "data": "2026-12-16 14:27",
+ "semnatura": "4K/U4g9qLZnsEPJEVk8o3jJCpV+sWGXmryiFEOi3nklpeaj7wFYJ8w3FwFOiUlRIIgzSHeNUDVoRtZF6KMHZCg=="
 }
