@@ -1,10 +1,10 @@
 {
- "versiune": "0.170",
- "descriere": "Bon: tastele din bara de jos (Insert, F5, F6, F7, F10, Ctrl+F1, Esc) se pot apasa si cu click.",
- "pachet": "pachete/0.170.bin",
- "sha256": "2f580e8844f762e75c889c9decffcde4f94fa27b4147d6f65ac045f286df2c55",
- "marime": 3380060,
+ "versiune": "0.171",
+ "descriere": "Bon: la intrebarile de incasare (numerar/card), Renunta la bon si Desfaci ambalajul (F6) butonul selectat este Da - Enter confirma, Esc = Nu.",
+ "pachet": "pachete/0.171.bin",
+ "sha256": "b3ab040635fdf49a53a4ef1bccfeddfc8ced78d78bc3440838254fd04c4a3650",
+ "marime": 3380253,
  "catre": "toti",
- "data": "2026-12-20 13:51",
- "semnatura": "vjNGLnHRsG/y9iWSTOHHTkRTuxF2cJOKx7CSjNxy6Si1EBd6CcXYbXBm0fxYSoRx0jvkCEGAjELiAPoVG7ByDA=="
+ "data": "2026-12-20 13:59",
+ "semnatura": "DmyMRJ7jSrT4Blf5VRLbTnkQdaW3u/PpoqcpYvaonE0SH28x2W1nrkVnfEO1e8SZ627T9lUudwtnTImAZeFWBg=="
 }
