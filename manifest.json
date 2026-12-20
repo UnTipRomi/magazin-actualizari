@@ -1,10 +1,10 @@
 {
- "versiune": "0.171",
- "descriere": "Bon: la intrebarile de incasare (numerar/card), Renunta la bon si Desfaci ambalajul (F6) butonul selectat este Da - Enter confirma, Esc = Nu.",
- "pachet": "pachete/0.171.bin",
- "sha256": "b3ab040635fdf49a53a4ef1bccfeddfc8ced78d78bc3440838254fd04c4a3650",
- "marime": 3380253,
+ "versiune": "0.172",
+ "descriere": "Ferestre de intrebare si randuri de butoane: sagetile stanga/dreapta muta selectia intre butoane; Enter apasa butonul selectat.",
+ "pachet": "pachete/0.172.bin",
+ "sha256": "d5df58cdc9d444f98c2b9480b7d6f7211a759b2df57c9303ae319d54ee08a971",
+ "marime": 3380769,
  "catre": "toti",
- "data": "2026-12-20 13:59",
- "semnatura": "DmyMRJ7jSrT4Blf5VRLbTnkQdaW3u/PpoqcpYvaonE0SH28x2W1nrkVnfEO1e8SZ627T9lUudwtnTImAZeFWBg=="
+ "data": "2026-12-20 14:05",
+ "semnatura": "RHgLzP29ZP2F+hxWYIIHpA0ZN1SC96InFXMHptyZusUko86hAEiHWB7ngFrpluWMlmCCdcEZz6ONMkxPQ5MADw=="
 }
