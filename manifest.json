@@ -1,10 +1,10 @@
 {
- "versiune": "0.165",
- "descriere": "Pe bon, cantitatea din Stoc curent se adauga doar cu Enter. La retur pe bon si SGR, daca retragerea nu reuseste, mesajul arata motivul si suma de retras manual. Sumele de retur apar cu virgula. Explicatia de la Imprimante a fost clarificata.",
- "pachet": "pachete/0.165.bin",
- "sha256": "23795aeb9b93801775b4382a0eabc937e23998dc900d75976685352fa2fbaa05",
- "marime": 3312867,
+ "versiune": "0.168",
+ "descriere": "Regim neplatitor de TVA si trecerea la platitor. Vanzare fractionata F6 (bucati din cutie/bax). Suport cantare digitale (eticheta si legate direct, F5). Modulul Revizii: arhiva, drepturi si notificari.",
+ "pachet": "pachete/0.168.bin",
+ "sha256": "514563d027c75f99fb5c472f2c8f0c76db630afff3ef43ee22b2978ff8b9e3d3",
+ "marime": 3379573,
  "catre": "toti",
- "data": "2026-12-16 14:27",
- "semnatura": "4K/U4g9qLZnsEPJEVk8o3jJCpV+sWGXmryiFEOi3nklpeaj7wFYJ8w3FwFOiUlRIIgzSHeNUDVoRtZF6KMHZCg=="
+ "data": "2026-12-20 10:50",
+ "semnatura": "3qeLqYNGbWWMT44ze95LwVzV+TKWCYoFLD1H14Ks5hVOewgxp4EJnIKIOp/Y+Om2/Gw3kuYHAZfQIbEdZOS6AQ=="
 }
