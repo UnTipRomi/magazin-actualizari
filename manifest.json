@@ -1,10 +1,10 @@
 {
- "versiune": "0.173",
- "descriere": "actualizare fereastra incasare prin card",
- "pachet": "pachete/0.173.bin",
- "sha256": "131b2e73179f3a3ca5926fa5e5dbe0bb60a854ae0ab40ede274a54ac058e60b2",
- "marime": 3386669,
+ "versiune": "0.174",
+ "descriere": "Incasare numerar cu a doua apasare Escape si corectii la plata cu cardul.",
+ "pachet": "pachete/0.174.bin",
+ "sha256": "f50f68d993d1bded613cc7d17e448f65324f4cd361b9b26cfc6eb4ed2560cade",
+ "marime": 3386225,
  "catre": "toti",
- "data": "2026-12-20 14:49",
- "semnatura": "jv4ug+YparabmkX3BKaI1DUnGMHKpd3WqBeJqgIdKXAIZP6TVFtggAaniUKcHD4BoxggM5HhQEIdjT9NBFb9AQ=="
+ "data": "2026-12-20 16:08",
+ "semnatura": "X9WSetaSlrusaoierNIvg5lYzTVoZ4uMsAB9lPbF6kMOeEt5zA2nj2x+8qgKrkDBHE7saSmo6pzEtHd5uqoZBg=="
 }
