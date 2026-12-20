@@ -1,10 +1,10 @@
 {
- "versiune": "0.175",
- "descriere": "Vendo Migrator in Administrare, cu asociere si verificare stoc, export XLSX/CSV si import direct cu backup. Manualul precizeaza conectorii nevalidati pe baze reale.",
- "pachet": "pachete/0.175.bin",
- "sha256": "901a7c6a159d35191d98363ac37bd7ebef43308e423045e72507178e9f3b08c9",
- "marime": 3753827,
+ "versiune": "0.175.1",
+ "descriere": "Vendo SMS: cod QR de asociere pe PC, cu adresa locala si codul temporar. Asocierea manuala ramane disponibila.",
+ "pachet": "pachete/0.175.1.bin",
+ "sha256": "387a74e71d3ea315037e78cc13f35b7209431c19adc11653254ff399382107da",
+ "marime": 3767384,
  "catre": "toti",
- "data": "2026-12-20 22:17",
- "semnatura": "KQ5Wfp7hvw1IcMlsiGDKlIsrGgfvSQlXWIPLcKZwtXq7Zg0TvyNYMckOe3v/crla1ttDGle7nX2Qa10HstmGAQ=="
+ "data": "2026-12-20 22:42",
+ "semnatura": "FGwTBHc8iaVe+QhdU6O9A3L/7QhX2IjsB9tbyHhxeUERvXoJ4jgnBMvgfaZCq+F3Dd2GzpnZkvcmxRfunIS1Aw=="
 }
