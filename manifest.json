@@ -1,10 +1,10 @@
 {
- "versiune": "0.168",
- "descriere": "Regim neplatitor de TVA si trecerea la platitor. Vanzare fractionata F6 (bucati din cutie/bax). Suport cantare digitale (eticheta si legate direct, F5). Modulul Revizii: arhiva, drepturi si notificari.",
- "pachet": "pachete/0.168.bin",
- "sha256": "514563d027c75f99fb5c472f2c8f0c76db630afff3ef43ee22b2978ff8b9e3d3",
- "marime": 3379573,
+ "versiune": "0.169",
+ "descriere": "Pe bon apare tasta F5 Cantar. Raport Z: dupa un Z facut din meniu nu se mai cere din nou la Bon nou; programul verifica intai daca Z-ul a fost deja scos.",
+ "pachet": "pachete/0.169.bin",
+ "sha256": "1d0638df23202d651a144f9bb90b454029725741ef9559c48ff9de9ed74d60c2",
+ "marime": 3379852,
  "catre": "toti",
- "data": "2026-12-20 10:50",
- "semnatura": "3qeLqYNGbWWMT44ze95LwVzV+TKWCYoFLD1H14Ks5hVOewgxp4EJnIKIOp/Y+Om2/Gw3kuYHAZfQIbEdZOS6AQ=="
+ "data": "2026-12-20 13:41",
+ "semnatura": "Gw+8xlWvvRKR4XKGbvZORpWT7RJfw9fw5vP2I7OOikbTerMY88jw+97KEXu84HmaaDNBYrsS5lC+aUtCqfRJCw=="
 }
