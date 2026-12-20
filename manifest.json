@@ -1,10 +1,10 @@
 {
- "versiune": "0.169",
- "descriere": "Pe bon apare tasta F5 Cantar. Raport Z: dupa un Z facut din meniu nu se mai cere din nou la Bon nou; programul verifica intai daca Z-ul a fost deja scos.",
- "pachet": "pachete/0.169.bin",
- "sha256": "1d0638df23202d651a144f9bb90b454029725741ef9559c48ff9de9ed74d60c2",
- "marime": 3379852,
+ "versiune": "0.170",
+ "descriere": "Bon: tastele din bara de jos (Insert, F5, F6, F7, F10, Ctrl+F1, Esc) se pot apasa si cu click.",
+ "pachet": "pachete/0.170.bin",
+ "sha256": "2f580e8844f762e75c889c9decffcde4f94fa27b4147d6f65ac045f286df2c55",
+ "marime": 3380060,
  "catre": "toti",
- "data": "2026-12-20 13:41",
- "semnatura": "Gw+8xlWvvRKR4XKGbvZORpWT7RJfw9fw5vP2I7OOikbTerMY88jw+97KEXu84HmaaDNBYrsS5lC+aUtCqfRJCw=="
+ "data": "2026-12-20 13:51",
+ "semnatura": "vjNGLnHRsG/y9iWSTOHHTkRTuxF2cJOKx7CSjNxy6Si1EBd6CcXYbXBm0fxYSoRx0jvkCEGAjELiAPoVG7ByDA=="
 }
