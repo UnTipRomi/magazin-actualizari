@@ -1,10 +1,10 @@
 {
- "versiune": "0.175.4",
- "descriere": "F3 - CUI optional pe bon la numerar si card.",
- "pachet": "pachete/0.175.4.bin",
- "sha256": "4fc6d71d316022a15183659609cce21056852ebcfd8b9b670bd8b89a385ac693",
- "marime": 3767023,
+ "versiune": "0.175.5",
+ "descriere": "Retusuri de afisare a tastelor la plata, SGR, Stocuri si Ajutor.",
+ "pachet": "pachete/0.175.5.bin",
+ "sha256": "bc2a3eb4497de32914a30e26ba31ec21e239a80cbcbc683c72e4fa0ed1ce6ab9",
+ "marime": 3767015,
  "catre": "toti",
- "data": "2026-12-22 09:16",
- "semnatura": "fTOlsIam656lfjmRmNyOvX9Og0sCj4MPb8eLz8E6OOdNtnRAqCzsGAFBbD8di6ATPyPlAQ6p+NEBVQ2UuXluBA=="
+ "data": "2026-12-22 22:22",
+ "semnatura": "PifISm8QT8MP1JfdaEzLpGVybYW//QehKj4HTEx0JLraQdTbjysbhmHCgs2xMjSweR95jZ6aTJaAFF5pn9ICCg=="
 }
