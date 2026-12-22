@@ -1,10 +1,10 @@
 {
- "versiune": "0.175.3",
- "descriere": "Vendo 0.175.3: retus vizual la incasarea rapida in numerar cu Esc.",
- "pachet": "pachete/0.175.3.bin",
- "sha256": "0bf626a38099e185aec47c0a03a0a3a3fb4b4c35482f512f93544c01806ff1c6",
- "marime": 3766812,
+ "versiune": "0.175.4",
+ "descriere": "F3 - CUI optional pe bon la numerar si card.",
+ "pachet": "pachete/0.175.4.bin",
+ "sha256": "4fc6d71d316022a15183659609cce21056852ebcfd8b9b670bd8b89a385ac693",
+ "marime": 3767023,
  "catre": "toti",
- "data": "2026-12-22 08:44",
- "semnatura": "CzO6GXPVcfjhoOPqE/BQokMAQuaAEfJmiMxCfFbQhunsurL4A5YfXKanT5TgEF3bvYAk973Lo5EMOBFDumDEAg=="
+ "data": "2026-12-22 09:16",
+ "semnatura": "fTOlsIam656lfjmRmNyOvX9Og0sCj4MPb8eLz8E6OOdNtnRAqCzsGAFBbD8di6ATPyPlAQ6p+NEBVQ2UuXluBA=="
 }
