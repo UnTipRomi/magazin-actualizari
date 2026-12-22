@@ -1,10 +1,10 @@
 {
- "versiune": "0.175.1",
- "descriere": "Vendo SMS: cod QR de asociere pe PC, cu adresa locala si codul temporar. Asocierea manuala ramane disponibila.",
- "pachet": "pachete/0.175.1.bin",
- "sha256": "387a74e71d3ea315037e78cc13f35b7209431c19adc11653254ff399382107da",
- "marime": 3767384,
+ "versiune": "0.175.2",
+ "descriere": "Vendo 0.175.2: descarcare strict FIFO si eliminarea reducerilor automate la expirare.",
+ "pachet": "pachete/0.175.2.bin",
+ "sha256": "8eba785afbc4458c7d53ae0a0940ad1e48be7d3278c77d0dbcf54dda01595f8e",
+ "marime": 3766586,
  "catre": "toti",
- "data": "2026-12-20 22:42",
- "semnatura": "FGwTBHc8iaVe+QhdU6O9A3L/7QhX2IjsB9tbyHhxeUERvXoJ4jgnBMvgfaZCq+F3Dd2GzpnZkvcmxRfunIS1Aw=="
+ "data": "2026-12-22 07:59",
+ "semnatura": "g4ZlUZQtvA/kJaQctB0Gwbs8b9cyYG9AwMt2ayELVtUYFdfGUeoY1JZfQKGM/Uu8ZfkwD3XiO46zgsUReuGNDg=="
 }
