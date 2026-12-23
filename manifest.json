@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.10",
- "descriere": "Gestiune corecta la produs nou, stoc din toate gestiunile in lista, avertisment discount oprit, meniuri si taste reparate",
- "pachet": "pachete/0.176.10.bin",
- "sha256": "f69cba2351c0ba5175aa64c41a81268a9ab2599f2b6ae74a9a69f6303df4550f",
- "marime": 3816899,
+ "versiune": "0.176.11",
+ "descriere": "Bani dati inapoi: raspuns intarziat de la casa de marcat; TVA corect la retur in mai multe transe",
+ "pachet": "pachete/0.176.11.bin",
+ "sha256": "840918deed6086eb0c31e88ba34e93d5bb1a207436c475d4e38f7699abcb706a",
+ "marime": 3821463,
  "catre": "toti",
- "data": "2026-12-23 19:42",
- "semnatura": "iFPdRczIcvaJ6FEfKlV0DbjyekfHr0x0my/cChbYsmBWY77lKD9fTS5Gu/FAXN0b9ffJfroxlSBWPNjkdCmbCA=="
+ "data": "2026-12-23 20:26",
+ "semnatura": "Fnow24TXboRjZWFzt3QQC4PZRo53lOwBA+nPpWadTpbuwMZTkmZtO2vH3rPowg3bzt0yWJtgAkj6ni3P3rsMBg=="
 }
