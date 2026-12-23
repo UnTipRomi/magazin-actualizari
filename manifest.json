@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.16",
- "descriere": "Bon reluat din asteptare: lista Stoc curent se actualizeaza imediat",
- "pachet": "pachete/0.176.16.bin",
- "sha256": "c8143c6ad04c2ba516b4ea95d62ae679a8ae752b871495d3c31ef1510a69e4fc",
- "marime": 3828440,
+ "versiune": "0.176.17",
+ "descriere": "Facturare avize: avizul deja facturat este refuzat; reevaluare cu pretul de la raft; gestiunea propusa MARFA; raport zilnic",
+ "pachet": "pachete/0.176.17.bin",
+ "sha256": "7bb707b316eec6845327fb91d37bd2ca6e76bb6f609a154853821d76d3f5795c",
+ "marime": 3829243,
  "catre": "toti",
- "data": "2026-12-23 22:21",
- "semnatura": "alWv1lIHCydeK5Hl2dEeEYpIu6DoWLWIV3qGxgsRmV429HIJ0r9fCPJXNxngF0cuQRzLP9QBqn54i0h4xcvoCA=="
+ "data": "2026-12-23 23:02",
+ "semnatura": "tKLw2VoLVr8T3S8GWk3iTaVMNBGhp9dA6rOCVHaOBg+cuVDB/5zVnTO5lscgkhup0ojva+gQYJK3+uLFZl07Aw=="
 }
