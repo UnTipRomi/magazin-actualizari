@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.15",
- "descriere": "Depunere numerar = incasare, retragere numerar = plata (buton ales din start); banii doar mutati in casierie se aleg separat",
- "pachet": "pachete/0.176.15.bin",
- "sha256": "99761d1334a12da9984ba955a2b964148fe149c0ac18fc115c15544dd7b43914",
- "marime": 3828378,
+ "versiune": "0.176.16",
+ "descriere": "Bon reluat din asteptare: lista Stoc curent se actualizeaza imediat",
+ "pachet": "pachete/0.176.16.bin",
+ "sha256": "c8143c6ad04c2ba516b4ea95d62ae679a8ae752b871495d3c31ef1510a69e4fc",
+ "marime": 3828440,
  "catre": "toti",
- "data": "2026-12-23 22:11",
- "semnatura": "Qle7nPpN/sSShXSKrZb8UYGWggXcZhK7BfsgeSKjl1nmp4Xt51JT9kTb52Ul/vTS37tciQDXpzL3VVN0HhvdCg=="
+ "data": "2026-12-23 22:21",
+ "semnatura": "alWv1lIHCydeK5Hl2dEeEYpIu6DoWLWIV3qGxgsRmV429HIJ0r9fCPJXNxngF0cuQRzLP9QBqn54i0h4xcvoCA=="
 }
