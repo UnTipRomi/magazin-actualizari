@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.7",
- "descriere": "Campuri vizibile la stornari, mesaje corectate",
- "pachet": "pachete/0.176.7.bin",
- "sha256": "462b78aace7c417dfc460bf1732177a844ee641dabaf628c6c394226b0ee2a09",
- "marime": 3809690,
+ "versiune": "0.176.9",
+ "descriere": "Sume scrise 1.234,56 citite corect; avertismente la greseli (marfa expirata, date in viitor, coduri gresite); ferestre si campuri mai clare",
+ "pachet": "pachete/0.176.9.bin",
+ "sha256": "8c3b21e09269007c89044bfb0ee319897f3592484a697b369858545d110ec320",
+ "marime": 3815505,
  "catre": "toti",
- "data": "2026-12-23 17:44",
- "semnatura": "jTI241Ss19dEy8eH7BrXFXUCvwwlzLFWLiEpcfLZJjYsn6VncilHqlo4ZblJXrPjXD9P8cQqhBD2v1bec6tLDw=="
+ "data": "2026-12-23 18:55",
+ "semnatura": "OJ4fDKD5sclvVT+8CNsw7khx5BB7HshbkzOzq1VQlUS4y0n3mv9B/jgBhzvRzh3vsILnBalxBNiYUSS40fcAAA=="
 }
