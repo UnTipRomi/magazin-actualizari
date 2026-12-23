@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.6",
- "descriere": "Retururi, contabilitate, POS automat",
- "pachet": "pachete/0.176.6.bin",
- "sha256": "b10805746cc2c43070a37dd5bb44cc00cd17fe6a9225095fc8f4327eb203783e",
- "marime": 3809397,
+ "versiune": "0.176.7",
+ "descriere": "Campuri vizibile la stornari, mesaje corectate",
+ "pachet": "pachete/0.176.7.bin",
+ "sha256": "462b78aace7c417dfc460bf1732177a844ee641dabaf628c6c394226b0ee2a09",
+ "marime": 3809690,
  "catre": "toti",
- "data": "2026-12-23 17:09",
- "semnatura": "s5h1pR8HpwX+TjGKyHpcnaDHeJAqG+FGIXU2JzudR10KXfzN7yXRjU0jDs2CGfIv6hivimuzvJNQMXIUynJ+Bw=="
+ "data": "2026-12-23 17:44",
+ "semnatura": "jTI241Ss19dEy8eH7BrXFXUCvwwlzLFWLiEpcfLZJjYsn6VncilHqlo4ZblJXrPjXD9P8cQqhBD2v1bec6tLDw=="
 }
