@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.17",
- "descriere": "Facturare avize: avizul deja facturat este refuzat; reevaluare cu pretul de la raft; gestiunea propusa MARFA; raport zilnic",
- "pachet": "pachete/0.176.17.bin",
- "sha256": "7bb707b316eec6845327fb91d37bd2ca6e76bb6f609a154853821d76d3f5795c",
- "marime": 3829243,
+ "versiune": "0.176.18",
+ "descriere": "Lucrari: cost corect din stoc, deviz cu TVA si total de plata, lucrarile anulate nu mai intra in raport. Vanzatorul fara drept nu mai poate modifica parteneri.",
+ "pachet": "pachete/0.176.18.bin",
+ "sha256": "6f14d53c3b988b45199f9e080b7022b30714852c348f5481711f83eeebc42dab",
+ "marime": 3830955,
  "catre": "toti",
- "data": "2026-12-23 23:02",
- "semnatura": "tKLw2VoLVr8T3S8GWk3iTaVMNBGhp9dA6rOCVHaOBg+cuVDB/5zVnTO5lscgkhup0ojva+gQYJK3+uLFZl07Aw=="
+ "data": "2026-12-23 23:40",
+ "semnatura": "CFHrSDYaMEZ5443laKODT5reZH4OSYVD+1YB2OXsiJJpdz/2wdheiH6cNd8pHmqY2JTBa/cPi1hNHi1F9J4lAQ=="
 }
