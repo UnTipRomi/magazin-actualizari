@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.9",
- "descriere": "Sume scrise 1.234,56 citite corect; avertismente la greseli (marfa expirata, date in viitor, coduri gresite); ferestre si campuri mai clare",
- "pachet": "pachete/0.176.9.bin",
- "sha256": "8c3b21e09269007c89044bfb0ee319897f3592484a697b369858545d110ec320",
- "marime": 3815505,
+ "versiune": "0.176.10",
+ "descriere": "Gestiune corecta la produs nou, stoc din toate gestiunile in lista, avertisment discount oprit, meniuri si taste reparate",
+ "pachet": "pachete/0.176.10.bin",
+ "sha256": "f69cba2351c0ba5175aa64c41a81268a9ab2599f2b6ae74a9a69f6303df4550f",
+ "marime": 3816899,
  "catre": "toti",
- "data": "2026-12-23 18:55",
- "semnatura": "OJ4fDKD5sclvVT+8CNsw7khx5BB7HshbkzOzq1VQlUS4y0n3mv9B/jgBhzvRzh3vsILnBalxBNiYUSS40fcAAA=="
+ "data": "2026-12-23 19:42",
+ "semnatura": "iFPdRczIcvaJ6FEfKlV0DbjyekfHr0x0my/cChbYsmBWY77lKD9fTS5Gu/FAXN0b9ffJfroxlSBWPNjkdCmbCA=="
 }
