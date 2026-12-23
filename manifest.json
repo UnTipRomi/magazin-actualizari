@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.11",
- "descriere": "Bani dati inapoi: raspuns intarziat de la casa de marcat; TVA corect la retur in mai multe transe",
- "pachet": "pachete/0.176.11.bin",
- "sha256": "840918deed6086eb0c31e88ba34e93d5bb1a207436c475d4e38f7699abcb706a",
- "marime": 3821463,
+ "versiune": "0.176.12",
+ "descriere": "Inchiderea lunii nu mai este blocata de avize; restaurarea arata ce se pierde; mesaje clare la numere gresite; retur WMS",
+ "pachet": "pachete/0.176.12.bin",
+ "sha256": "ba3b4bde96ec2fd3e64656dcf3f26d6b45797ca93370b64b1e0f5f0cb4179a93",
+ "marime": 3825699,
  "catre": "toti",
- "data": "2026-12-23 20:26",
- "semnatura": "Fnow24TXboRjZWFzt3QQC4PZRo53lOwBA+nPpWadTpbuwMZTkmZtO2vH3rPowg3bzt0yWJtgAkj6ni3P3rsMBg=="
+ "data": "2026-12-23 20:56",
+ "semnatura": "WyZbHXKVPdldG+i70zawDwDw4dz8O3sKmjIWQrA3aH54nsVMByngaRasxrvr53EfUGSCt87IIXQfKTYfZxLqBw=="
 }
