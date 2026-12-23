@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.13",
- "descriere": "Copia in cloud merge din nou dupa reinstalarea Windows (se scrie parola din nou); restaurarea are Nu ca buton ales",
- "pachet": "pachete/0.176.13.bin",
- "sha256": "93eb86ca5bea6d809cf680e92945397a74701a479a357b62cd623ef7cdc61c38",
- "marime": 3826561,
+ "versiune": "0.176.14",
+ "descriere": "Depunere/retragere numerar: intreaba de unde vin banii; plata partiala; Enter la incasare; bon reluat; raport zilnic",
+ "pachet": "pachete/0.176.14.bin",
+ "sha256": "7438531a3283c685ee0da3f0370f21679af252896293d4bb16bad12030ace103",
+ "marime": 3828272,
  "catre": "toti",
- "data": "2026-12-23 21:06",
- "semnatura": "GFMCPyLitW/RPwH+XRUEhcFjWPjM5BzLzJKDV9BAM2dxHq/ESRpJxwBAA8TxRBQMjg53ph7rbDpCnTm3GhqFCA=="
+ "data": "2026-12-23 21:46",
+ "semnatura": "4fqx6EKGRiOZewbs/O+3TSzT4zmDlloErtdQdDX56EDSmYqL43oL3wdnoDDsJk3Mtq4Z9rSzf9i4u7QbRdLlCw=="
 }
