@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.18",
- "descriere": "Lucrari: cost corect din stoc, deviz cu TVA si total de plata, lucrarile anulate nu mai intra in raport. Vanzatorul fara drept nu mai poate modifica parteneri.",
- "pachet": "pachete/0.176.18.bin",
- "sha256": "6f14d53c3b988b45199f9e080b7022b30714852c348f5481711f83eeebc42dab",
- "marime": 3830955,
+ "versiune": "0.176.19",
+ "descriere": "Lucrari: factura si consumul se fac impreuna sau deloc. Vanzator: numele serviciului pe bon, cautarea produselor, tasta Esc la aprobare.",
+ "pachet": "pachete/0.176.19.bin",
+ "sha256": "e70bae4cb5f2ec35a1012c8828f2c30546f69128360d3713e48515c43057f39c",
+ "marime": 3831383,
  "catre": "toti",
- "data": "2026-12-23 23:40",
- "semnatura": "CFHrSDYaMEZ5443laKODT5reZH4OSYVD+1YB2OXsiJJpdz/2wdheiH6cNd8pHmqY2JTBa/cPi1hNHi1F9J4lAQ=="
+ "data": "2026-12-24 00:09",
+ "semnatura": "bfUic0E0D1jYLmxIiZGeIeDoYIdstsoACXU+EtZ24Lx9lbkTAElBZHqk975GYZebD9LY4TF3j941lDwiqwqZCA=="
 }
