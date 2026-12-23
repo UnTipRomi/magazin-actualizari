@@ -1,10 +1,10 @@
 {
- "versiune": "0.175.5",
- "descriere": "Retusuri de afisare a tastelor la plata, SGR, Stocuri si Ajutor.",
- "pachet": "pachete/0.175.5.bin",
- "sha256": "bc2a3eb4497de32914a30e26ba31ec21e239a80cbcbc683c72e4fa0ed1ce6ab9",
- "marime": 3767015,
+ "versiune": "0.176.6",
+ "descriere": "Retururi, contabilitate, POS automat",
+ "pachet": "pachete/0.176.6.bin",
+ "sha256": "b10805746cc2c43070a37dd5bb44cc00cd17fe6a9225095fc8f4327eb203783e",
+ "marime": 3809397,
  "catre": "toti",
- "data": "2026-12-22 22:22",
- "semnatura": "PifISm8QT8MP1JfdaEzLpGVybYW//QehKj4HTEx0JLraQdTbjysbhmHCgs2xMjSweR95jZ6aTJaAFF5pn9ICCg=="
+ "data": "2026-12-23 17:09",
+ "semnatura": "s5h1pR8HpwX+TjGKyHpcnaDHeJAqG+FGIXU2JzudR10KXfzN7yXRjU0jDs2CGfIv6hivimuzvJNQMXIUynJ+Bw=="
 }
