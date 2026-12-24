@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.41",
- "descriere": "Utilizatori si drepturi: sectiunea noua Notificari. Administratorul alege la fiecare utilizator ce mesaje apar. Schimbarile se vad in Jurnal aprobari.",
- "pachet": "pachete/0.176.41.bin",
- "sha256": "4e6bc436ebc12a6d1cb10aacf1742611c90ee0f2913a8348bea903f66729821c",
- "marime": 3840666,
+ "versiune": "0.176.42",
+ "descriere": "Bon incasat cu Esc: la „Nu, corectez” (marfa expirata sau alt avertisment) programul se intoarce direct pe bon.",
+ "pachet": "pachete/0.176.42.bin",
+ "sha256": "921580f2fe858987ddb36a7bae9ed966143b587973fa72f4514c659ece547317",
+ "marime": 3840742,
  "catre": "toti",
- "data": "2026-12-25 00:47",
- "semnatura": "20+TlQCvdi1jClrTFHrjuFwarGIZjbLVWk6rQZY9tzgp77oRdjRrvmcJh+R3b3dO/eGLnzw7COQBkP1tHdYRAw=="
+ "data": "2026-12-25 01:33",
+ "semnatura": "7C0TAH10lt9AsRtu430Nc/3AcCvIO7/phBhIok4WiVpAb3Me0NvCdaEvU2GPbq2meGCRbUcMJgoxVSTNh/nZAA=="
 }
