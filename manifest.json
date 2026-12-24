@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.32",
- "descriere": "NIR din factura PDF: citire directa, cu cifrele exacte; transportul si timbrul verde intra in costul marfii; reparatii mici.",
- "pachet": "pachete/0.176.32.bin",
- "sha256": "8115299ec547315df69184b93c950463b0176080f56889f2f5c6081761b8447d",
- "marime": 3856007,
+ "versiune": "0.176.33",
+ "descriere": "NIR din factura scanata sau fotografiata: citire mai buna; acelasi fisier se poate incarca din nou dupa un refuz.",
+ "pachet": "pachete/0.176.33.bin",
+ "sha256": "ff2b30c83fdee8e9180bc5b3c1e0b798ee1ec71fcaf941a41b137a75693ea67e",
+ "marime": 3855840,
  "catre": "toti",
- "data": "2026-12-24 17:36",
- "semnatura": "v1mhWYTSaFV4KAxmlbqbpLd5VanfCPAyFYUyXB+cy6biglYEIqhF7itVcyZFp3OMCVbHbi2snoKjxij2YOFHBQ=="
+ "data": "2026-12-24 17:59",
+ "semnatura": "dm8PyIBNHLiZqtfnJC4EeHJcoop7n0qQOH+8NRFqqBJjbupngHqeavHcT9gK5h/fc4gOoowKVdUHBZrEvaxJAw=="
 }
