@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.29",
- "descriere": "Import Excel la Revizii: datele gresite se vad inainte de import; mesaj corect la arhiva de revizii; reparatii mici.",
- "pachet": "pachete/0.176.29.bin",
- "sha256": "4652202371b87905bf0814d138763b0646289dee57b01e040645e889b44f666e",
- "marime": 3845455,
+ "versiune": "0.176.30",
+ "descriere": "Raportul Z se cere numai cand il cere casa de marcat; cand casa il cere, bonul iese singur dupa Z; mesaje mai clare la bon; reparatii mici.",
+ "pachet": "pachete/0.176.30.bin",
+ "sha256": "d85545a9cd313fae93529f5d24aedfae6e11dd85f15dd0d80cbd9987dc486fda",
+ "marime": 3847284,
  "catre": "toti",
- "data": "2026-12-24 15:56",
- "semnatura": "bB923QmnxotOh83RvmEsHQvcszrP3LQu0GIJqRZV9j0kFwJyF/FMCZ6Y0kDDBMhbKLhl+VhanIHdwUSYAQtODA=="
+ "data": "2026-12-24 16:30",
+ "semnatura": "c2rXj4sl4hPO2Xyr/zVhLvMMbJ/sNy4QgJI4qJiTMccq8Fl3X2motvNds2QUY5fT9b85ssZGDxiz6IfL36bSBw=="
 }
