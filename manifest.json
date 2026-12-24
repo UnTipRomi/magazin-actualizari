@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.38",
- "descriere": "Gateway: cod scurt de 8 semne pentru legarea magazinelor; avizul propune TVA si pret la produs nou. Stergerea adaosului nu mai schimba pretul. Mesaj clar cand serverul lipseste la bon nou.",
- "pachet": "pachete/0.176.38.bin",
- "sha256": "dad28ed282cb885adfe78f6318fd6cca314ffb343f77423bc2e04230f4595013",
- "marime": 3855834,
+ "versiune": "0.176.39",
+ "descriere": "Sediu si magazine: avertisment la promotie sub cost, receptia partiala se vede la avize, datele magazinelor raman dupa actualizare. Stergerea adaosului pastreaza pretul.",
+ "pachet": "pachete/0.176.39.bin",
+ "sha256": "b586d491b63041f79b492aa5178f5b053d932ea78d4f3778b4477a018ec7391c",
+ "marime": 3856200,
  "catre": "toti",
- "data": "2026-12-24 22:30",
- "semnatura": "cVgAgK3K9RWmBP6E+F5gBQ49vaOhLM0iO9DzXJuI2pcOQ3h+sXn7TQ2d/hIWVeqoJXPJox+87du2JDT3nw3jAQ=="
+ "data": "2026-12-24 23:45",
+ "semnatura": "Y4RNPLJ1UVKhq9YJGGRAGmBOHHBjRf5zBOVg1hvVC1j/svQHSM7EC/aXXce/7iD85PDfKd/Cx1COKOhe7T0PAA=="
 }
