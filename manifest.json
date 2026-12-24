@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.26",
- "descriere": "Plata cu numar de chitanta folosit si la alt furnizor se salveaza; intrebare la preturi mult diferite (virgula uitata), la numere de factura sarite si la 1,5 bucati; reparatii mici.",
- "pachet": "pachete/0.176.26.bin",
- "sha256": "738b291a759cc84d7ea70965096a4ecb7663c28d5b14c01ce8c4814d279be5c1",
- "marime": 3855583,
+ "versiune": "0.176.27",
+ "descriere": "Schimbarea cotei de TVA nu mai dubleaza grupa casei; mesaje clare la salvari refuzate; avertizari la CUI, IBAN si data de expirare gresite; rafturi WMS fara dubluri; reparatii mici.",
+ "pachet": "pachete/0.176.27.bin",
+ "sha256": "c639d9452cdf6dbe0232690987b6987d4711473f2389282a4f2bffd6a7b3658a",
+ "marime": 3844571,
  "catre": "toti",
- "data": "2026-12-24 13:15",
- "semnatura": "+maun5Ie9FQy90/wFtRrkKFQDjdXkIs/Mz2zRWekik/Qey/sMyRAVRNUfnzHxWccoqjo3UDcbR6kYb9t+S2pAg=="
+ "data": "2026-12-24 14:41",
+ "semnatura": "YatHjv1alXFae7SYbbbTNgovOCZtwj003Gn4X1UIaVjSeGawx1D48ckaGKEt9Ge7UNSoHauVLuJ2P/ph4gEZDA=="
 }
