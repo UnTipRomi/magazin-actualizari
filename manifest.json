@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.30",
- "descriere": "Raportul Z se cere numai cand il cere casa de marcat; cand casa il cere, bonul iese singur dupa Z; mesaje mai clare la bon; reparatii mici.",
- "pachet": "pachete/0.176.30.bin",
- "sha256": "d85545a9cd313fae93529f5d24aedfae6e11dd85f15dd0d80cbd9987dc486fda",
- "marime": 3847284,
+ "versiune": "0.176.31",
+ "descriere": "Bonul lasat in asteptare la casa nu mai ramane pe ecran: se deschide un bon nou; mesaj clar daca bonul a iesit deja.",
+ "pachet": "pachete/0.176.31.bin",
+ "sha256": "198a053f28ac91777d3a9d968e26ed14c7902b5fb1309c6244f7401114e709a9",
+ "marime": 3847659,
  "catre": "toti",
- "data": "2026-12-24 16:30",
- "semnatura": "c2rXj4sl4hPO2Xyr/zVhLvMMbJ/sNy4QgJI4qJiTMccq8Fl3X2motvNds2QUY5fT9b85ssZGDxiz6IfL36bSBw=="
+ "data": "2026-12-24 16:59",
+ "semnatura": "PmNfIo+25aMMW4xoRbQH6TKu+ZFFZNq4p0LVBWpxaAOZIsVmD9Z/UqyaVMNdt1IV4D6ACyXrg8tlnoaRReWkBg=="
 }
