@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.27",
- "descriere": "Schimbarea cotei de TVA nu mai dubleaza grupa casei; mesaje clare la salvari refuzate; avertizari la CUI, IBAN si data de expirare gresite; rafturi WMS fara dubluri; reparatii mici.",
- "pachet": "pachete/0.176.27.bin",
- "sha256": "c639d9452cdf6dbe0232690987b6987d4711473f2389282a4f2bffd6a7b3658a",
- "marime": 3844571,
+ "versiune": "0.176.28",
+ "descriere": "Solduri clienti si lista de facturi mult mai rapide; pe bon, numele scris la cantitate trece in cautare; locatia produsului in WMS se vede corect; reparatii mici.",
+ "pachet": "pachete/0.176.28.bin",
+ "sha256": "8405e5ff87a1d271b957beadf421212be6727245dec364483047f4eb29eb4ad7",
+ "marime": 3845152,
  "catre": "toti",
- "data": "2026-12-24 14:41",
- "semnatura": "YatHjv1alXFae7SYbbbTNgovOCZtwj003Gn4X1UIaVjSeGawx1D48ckaGKEt9Ge7UNSoHauVLuJ2P/ph4gEZDA=="
+ "data": "2026-12-24 15:10",
+ "semnatura": "HdTk6vJfYASbS6gHKj8C3cb5MGpCRuzT91bMn3ybV+OR5/j4QCjP79ap82cqUGq0rTUY+JjlUFZK84U/qUMhDw=="
 }
