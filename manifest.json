@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.28",
- "descriere": "Solduri clienti si lista de facturi mult mai rapide; pe bon, numele scris la cantitate trece in cautare; locatia produsului in WMS se vede corect; reparatii mici.",
- "pachet": "pachete/0.176.28.bin",
- "sha256": "8405e5ff87a1d271b957beadf421212be6727245dec364483047f4eb29eb4ad7",
- "marime": 3845152,
+ "versiune": "0.176.29",
+ "descriere": "Import Excel la Revizii: datele gresite se vad inainte de import; mesaj corect la arhiva de revizii; reparatii mici.",
+ "pachet": "pachete/0.176.29.bin",
+ "sha256": "4652202371b87905bf0814d138763b0646289dee57b01e040645e889b44f666e",
+ "marime": 3845455,
  "catre": "toti",
- "data": "2026-12-24 15:10",
- "semnatura": "HdTk6vJfYASbS6gHKj8C3cb5MGpCRuzT91bMn3ybV+OR5/j4QCjP79ap82cqUGq0rTUY+JjlUFZK84U/qUMhDw=="
+ "data": "2026-12-24 15:56",
+ "semnatura": "bB923QmnxotOh83RvmEsHQvcszrP3LQu0GIJqRZV9j0kFwJyF/FMCZ6Y0kDDBMhbKLhl+VhanIHdwUSYAQtODA=="
 }
