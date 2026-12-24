@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.35",
- "descriere": "NIR din factura scanata: citire reparata; factura dublata este recunoscuta si cand numarul este scris fara serie.",
- "pachet": "pachete/0.176.35.bin",
- "sha256": "04c225d54185e66134a08a859922a9ab2b3eecd743b63a06062838a509bfcf09",
- "marime": 3855798,
+ "versiune": "0.176.36",
+ "descriere": "NIR din factura: se recunosc NR. FACTURII, data scrisa cu spatii si scadenta.",
+ "pachet": "pachete/0.176.36.bin",
+ "sha256": "aef3ae43423232f39eb31dd8eb66d53a2c20d1afd78def57dfef76e958ae83d9",
+ "marime": 3856055,
  "catre": "toti",
- "data": "2026-12-24 18:40",
- "semnatura": "gnQRGwK93OckO4tRLlmkAW0QoCMcDiZ305ACx0auhxbKhvFInYBEUjGRxTs/xFZip2RrLQSWjiXUnFeMXCfrBA=="
+ "data": "2026-12-24 19:15",
+ "semnatura": "PRHhR1t1iv+ceqJjTAvZQ1Ef3JMYcj/vjtOsIabaJClr94FcqGzqKOZo9gjb7C0beA3qnFced8WN/VZ9S4nrAg=="
 }
