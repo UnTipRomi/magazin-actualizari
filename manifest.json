@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.22",
- "descriere": "Storno furnizor: returul si reducerea nu mai depasesc factura; comanda primita in mai multe transe; voucher SGR; marja ERP la servicii; reparatii mici",
- "pachet": "pachete/0.176.22.bin",
- "sha256": "cc49c327405d67efafcff9ecb08145d8c8922a1d0ce209119417adc1bad502ab",
- "marime": 3841503,
+ "versiune": "0.176.23",
+ "descriere": "Furnizor neplatitor de TVA: produsul nou nu mai ramane cu TVA 0 la vanzare; pret de vanzare corect pe NIR; avize intre magazine: produs nou pe loc si lipsa la receptie; reparatii mici",
+ "pachet": "pachete/0.176.23.bin",
+ "sha256": "79fcb8723d4f557a12eabce3de9f101b807b39b350878c4a60bd2447e093386e",
+ "marime": 3843565,
  "catre": "toti",
- "data": "2026-12-24 09:30",
- "semnatura": "7R2IYN9UID0aJZbzk3/V9yMnZw6brZp2ch8ksvfVUp9K6CFqN4sgSIZAzBQQ3X7ismFN9UcPXd9Iz6TOeCnhDw=="
+ "data": "2026-12-24 10:16",
+ "semnatura": "AnlY+tU6tujqOjVzotgaCZX0YmNoSvgIxhHaJJyucK+ULyDSA2eOovwSnbhnPgonTVNsLtgA1nGXR6v6nrHGAg=="
 }
