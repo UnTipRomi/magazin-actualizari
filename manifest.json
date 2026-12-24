@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.23",
- "descriere": "Furnizor neplatitor de TVA: produsul nou nu mai ramane cu TVA 0 la vanzare; pret de vanzare corect pe NIR; avize intre magazine: produs nou pe loc si lipsa la receptie; reparatii mici",
- "pachet": "pachete/0.176.23.bin",
- "sha256": "79fcb8723d4f557a12eabce3de9f101b807b39b350878c4a60bd2447e093386e",
- "marime": 3843565,
+ "versiune": "0.176.24",
+ "descriere": "NIR anulat: revin preturile vechi; bonul se salveaza pe data corecta; inventar cu data de expirare la plus; import stoc fara dublare; comenzi fara dubluri; gestiuni si parteneri protejati; reparatii mici",
+ "pachet": "pachete/0.176.24.bin",
+ "sha256": "82530ec708c46afd55f702cc5f00a287f2df369c1e3bb247a41a7c8bc8c54ba5",
+ "marime": 3850117,
  "catre": "toti",
- "data": "2026-12-24 10:16",
- "semnatura": "AnlY+tU6tujqOjVzotgaCZX0YmNoSvgIxhHaJJyucK+ULyDSA2eOovwSnbhnPgonTVNsLtgA1nGXR6v6nrHGAg=="
+ "data": "2026-12-24 11:39",
+ "semnatura": "Ydoph9ZstgNhw70WjW4yk+B7DNWNqZYUbHrGQL8tvBv+DhWGY3ASvaHjRlHBDTxbdnSkyyVKIEkEHmpUVRZwAg=="
 }
