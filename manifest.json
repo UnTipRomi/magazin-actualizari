@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.34",
- "descriere": "NIR din factura fotografiata sau scanata: citire mult mai buna, cu sumele verificate cu totalul facturii.",
- "pachet": "pachete/0.176.34.bin",
- "sha256": "fef0ebbf11d64f1887ba5dcbc37d0611672ddc70384b8e64b4093ae4ac8a492f",
- "marime": 3855546,
+ "versiune": "0.176.35",
+ "descriere": "NIR din factura scanata: citire reparata; factura dublata este recunoscuta si cand numarul este scris fara serie.",
+ "pachet": "pachete/0.176.35.bin",
+ "sha256": "04c225d54185e66134a08a859922a9ab2b3eecd743b63a06062838a509bfcf09",
+ "marime": 3855798,
  "catre": "toti",
- "data": "2026-12-24 18:19",
- "semnatura": "QnzzMKZuZI0ezThDx/4B2BLfpgbuIoLsZvSsSOEEb7okAA1Q+y9wwheM6saERT5jsVLfRv1I5QL0HeaQDQgnDg=="
+ "data": "2026-12-24 18:40",
+ "semnatura": "gnQRGwK93OckO4tRLlmkAW0QoCMcDiZ305ACx0auhxbKhvFInYBEUjGRxTs/xFZip2RrLQSWjiXUnFeMXCfrBA=="
 }
