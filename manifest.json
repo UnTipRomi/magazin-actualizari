@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.20",
- "descriere": "e-Factura si pentru persoane fizice; transfer la produse cu garantie SGR; fisa clientului si furnizorului corecta; NIR tiparit complet; date corecte dupa miezul noptii; comenzi WMS; reparatii mici",
- "pachet": "pachete/0.176.20.bin",
- "sha256": "1d3655865090fa53a6cce1ceb89146c67545d0692c41bef083e0ecba2e4e7c7a",
- "marime": 3837122,
+ "versiune": "0.176.21",
+ "descriere": "Castigul la lucrari corect in rapoarte; stornare partiala la ban; lista de inventariere completa; atentionari la date incomplete, chitanta lipsa, pret sub cost; reparatii mici",
+ "pachet": "pachete/0.176.21.bin",
+ "sha256": "93bcab0c05cce48bebe9a794dd8d4ba844a6701dda8c88e1e3737356730291d5",
+ "marime": 3839112,
  "catre": "toti",
- "data": "2026-12-24 07:33",
- "semnatura": "1OYaYASbYwWx2aItSwRriie0NOIECs2GRYaqbv6zDsWSG+DKMlg9FoLAMdFXkKP8+L2H7t39cGI44x7dKJfyBg=="
+ "data": "2026-12-24 08:46",
+ "semnatura": "qEQDjfj0CsEMWmhTcJZMH7L/niTmuJ/L4hYM2/9O7XKVXwxRSFykgoE+dfWvffTdnZvlIzg31tiPUEpPIUe8AQ=="
 }
