@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.33",
- "descriere": "NIR din factura scanata sau fotografiata: citire mai buna; acelasi fisier se poate incarca din nou dupa un refuz.",
- "pachet": "pachete/0.176.33.bin",
- "sha256": "ff2b30c83fdee8e9180bc5b3c1e0b798ee1ec71fcaf941a41b137a75693ea67e",
- "marime": 3855840,
+ "versiune": "0.176.34",
+ "descriere": "NIR din factura fotografiata sau scanata: citire mult mai buna, cu sumele verificate cu totalul facturii.",
+ "pachet": "pachete/0.176.34.bin",
+ "sha256": "fef0ebbf11d64f1887ba5dcbc37d0611672ddc70384b8e64b4093ae4ac8a492f",
+ "marime": 3855546,
  "catre": "toti",
- "data": "2026-12-24 17:59",
- "semnatura": "dm8PyIBNHLiZqtfnJC4EeHJcoop7n0qQOH+8NRFqqBJjbupngHqeavHcT9gK5h/fc4gOoowKVdUHBZrEvaxJAw=="
+ "data": "2026-12-24 18:19",
+ "semnatura": "QnzzMKZuZI0ezThDx/4B2BLfpgbuIoLsZvSsSOEEb7okAA1Q+y9wwheM6saERT5jsVLfRv1I5QL0HeaQDQgnDg=="
 }
