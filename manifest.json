@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.19",
- "descriere": "Lucrari: factura si consumul se fac impreuna sau deloc. Vanzator: numele serviciului pe bon, cautarea produselor, tasta Esc la aprobare.",
- "pachet": "pachete/0.176.19.bin",
- "sha256": "e70bae4cb5f2ec35a1012c8828f2c30546f69128360d3713e48515c43057f39c",
- "marime": 3831383,
+ "versiune": "0.176.20",
+ "descriere": "e-Factura si pentru persoane fizice; transfer la produse cu garantie SGR; fisa clientului si furnizorului corecta; NIR tiparit complet; date corecte dupa miezul noptii; comenzi WMS; reparatii mici",
+ "pachet": "pachete/0.176.20.bin",
+ "sha256": "1d3655865090fa53a6cce1ceb89146c67545d0692c41bef083e0ecba2e4e7c7a",
+ "marime": 3837122,
  "catre": "toti",
- "data": "2026-12-24 00:09",
- "semnatura": "bfUic0E0D1jYLmxIiZGeIeDoYIdstsoACXU+EtZ24Lx9lbkTAElBZHqk975GYZebD9LY4TF3j941lDwiqwqZCA=="
+ "data": "2026-12-24 07:33",
+ "semnatura": "1OYaYASbYwWx2aItSwRriie0NOIECs2GRYaqbv6zDsWSG+DKMlg9FoLAMdFXkKP8+L2H7t39cGI44x7dKJfyBg=="
 }
