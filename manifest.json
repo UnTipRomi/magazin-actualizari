@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.39",
- "descriere": "Sediu si magazine: avertisment la promotie sub cost, receptia partiala se vede la avize, datele magazinelor raman dupa actualizare. Stergerea adaosului pastreaza pretul.",
- "pachet": "pachete/0.176.39.bin",
- "sha256": "b586d491b63041f79b492aa5178f5b053d932ea78d4f3778b4477a018ec7391c",
- "marime": 3856200,
+ "versiune": "0.176.40",
+ "descriere": "Avize de iesire catre magazine: receptia partiala se vede si cand exista avize inca neconfirmate.",
+ "pachet": "pachete/0.176.40.bin",
+ "sha256": "0139f30179df2d82e8b96b1e6ce97361f37f9e972f4dac9123a891adea1351b5",
+ "marime": 3855997,
  "catre": "toti",
- "data": "2026-12-24 23:45",
- "semnatura": "Y4RNPLJ1UVKhq9YJGGRAGmBOHHBjRf5zBOVg1hvVC1j/svQHSM7EC/aXXce/7iD85PDfKd/Cx1COKOhe7T0PAA=="
+ "data": "2026-12-25 00:00",
+ "semnatura": "xLuvU0iM0cP1/SQNpR89y8BEeP/+WBo5i8T5JvVv8SZboTBkI1PFRkbphuALFVzye4d6L7Q/wGGPlf/kR5LtAw=="
 }
