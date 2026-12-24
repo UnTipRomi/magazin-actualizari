@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.24",
- "descriere": "NIR anulat: revin preturile vechi; bonul se salveaza pe data corecta; inventar cu data de expirare la plus; import stoc fara dublare; comenzi fara dubluri; gestiuni si parteneri protejati; reparatii mici",
- "pachet": "pachete/0.176.24.bin",
- "sha256": "82530ec708c46afd55f702cc5f00a287f2df369c1e3bb247a41a7c8bc8c54ba5",
- "marime": 3850117,
+ "versiune": "0.176.25",
+ "descriere": "Ctrl+Enter preia cifra abia scrisa; lucrarile avertizeaza la stoc insuficient sau pierdere; bon oprit la cota TVA gresita in casa; promotii ERP cu intrebare de distribuire; reparatii la revizii, avize, WMS si rapoarte.",
+ "pachet": "pachete/0.176.25.bin",
+ "sha256": "a23d83895683e5da4322e5e04b35b74cb3b9c6b77537d6a27c66ca26e3c43f1f",
+ "marime": 3853605,
  "catre": "toti",
- "data": "2026-12-24 11:39",
- "semnatura": "Ydoph9ZstgNhw70WjW4yk+B7DNWNqZYUbHrGQL8tvBv+DhWGY3ASvaHjRlHBDTxbdnSkyyVKIEkEHmpUVRZwAg=="
+ "data": "2026-12-24 12:33",
+ "semnatura": "AIV/aHfYpYzoviWZg1m8/HiaxlYHGPaWOz44ietfIHSUN4oYET9nYTU/6sq1Oki+PxIM8edqEkeP56UPddfxDg=="
 }
