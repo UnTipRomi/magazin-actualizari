@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.40",
- "descriere": "Avize de iesire catre magazine: receptia partiala se vede si cand exista avize inca neconfirmate.",
- "pachet": "pachete/0.176.40.bin",
- "sha256": "0139f30179df2d82e8b96b1e6ce97361f37f9e972f4dac9123a891adea1351b5",
- "marime": 3855997,
+ "versiune": "0.176.41",
+ "descriere": "Utilizatori si drepturi: sectiunea noua Notificari. Administratorul alege la fiecare utilizator ce mesaje apar. Schimbarile se vad in Jurnal aprobari.",
+ "pachet": "pachete/0.176.41.bin",
+ "sha256": "4e6bc436ebc12a6d1cb10aacf1742611c90ee0f2913a8348bea903f66729821c",
+ "marime": 3840666,
  "catre": "toti",
- "data": "2026-12-25 00:00",
- "semnatura": "xLuvU0iM0cP1/SQNpR89y8BEeP/+WBo5i8T5JvVv8SZboTBkI1PFRkbphuALFVzye4d6L7Q/wGGPlf/kR5LtAw=="
+ "data": "2026-12-25 00:47",
+ "semnatura": "20+TlQCvdi1jClrTFHrjuFwarGIZjbLVWk6rQZY9tzgp77oRdjRrvmcJh+R3b3dO/eGLnzw7COQBkP1tHdYRAw=="
 }
