@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.21",
- "descriere": "Castigul la lucrari corect in rapoarte; stornare partiala la ban; lista de inventariere completa; atentionari la date incomplete, chitanta lipsa, pret sub cost; reparatii mici",
- "pachet": "pachete/0.176.21.bin",
- "sha256": "93bcab0c05cce48bebe9a794dd8d4ba844a6701dda8c88e1e3737356730291d5",
- "marime": 3839112,
+ "versiune": "0.176.22",
+ "descriere": "Storno furnizor: returul si reducerea nu mai depasesc factura; comanda primita in mai multe transe; voucher SGR; marja ERP la servicii; reparatii mici",
+ "pachet": "pachete/0.176.22.bin",
+ "sha256": "cc49c327405d67efafcff9ecb08145d8c8922a1d0ce209119417adc1bad502ab",
+ "marime": 3841503,
  "catre": "toti",
- "data": "2026-12-24 08:46",
- "semnatura": "qEQDjfj0CsEMWmhTcJZMH7L/niTmuJ/L4hYM2/9O7XKVXwxRSFykgoE+dfWvffTdnZvlIzg31tiPUEpPIUe8AQ=="
+ "data": "2026-12-24 09:30",
+ "semnatura": "7R2IYN9UID0aJZbzk3/V9yMnZw6brZp2ch8ksvfVUp9K6CFqN4sgSIZAzBQQ3X7ismFN9UcPXd9Iz6TOeCnhDw=="
 }
