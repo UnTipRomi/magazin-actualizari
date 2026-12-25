@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.45",
- "descriere": "Avertisment cand numerarul zilei cu acelasi partener trece de plafonul legal; limitele se schimba din Atentionari la vanzare, iar mesajul se poate ascunde la fiecare utilizator din Notificari. Parola noua: minim 6 caractere.",
- "pachet": "pachete/0.176.45.bin",
- "sha256": "474a478c60033cb7572a7818e471271abe7bc52bc1c3da28e5daa8d5a5f61a35",
- "marime": 3844986,
+ "versiune": "0.177.3",
+ "descriere": "Modul nou, oprit la inceput: Vendo Formula (retete, productie pe loturi, etichete), se porneste din Utilizatori si drepturi. Certificat de garantie in Ajutor - Despre program. Bon la firma neplatitoare: fara coloana TVA. Tastatura ramane in fereastra deschisa.",
+ "pachet": "pachete/0.177.3.bin",
+ "sha256": "ce41d52e9c74efb5ea42bc01ce36a7361ebe1857a4331947b74a6b749538305d",
+ "marime": 3625678,
  "catre": "toti",
- "data": "2026-12-25 11:12",
- "semnatura": "2+FI4QAlk7cMqJituTbELw5U+8m+KCT5T/6zlYbywOWlh6Z+Rnns5FeNQ9lN/Q2jW/THMHZ8O45gM1h8Yb0NCQ=="
+ "data": "2026-12-25 19:22",
+ "semnatura": "wqLG4/vSNGlrZElj/dh6HT6gm2/3+o+cIEkh/M3UZMSKE5nemCODwdp9L0TE56nADs6t2PakyxVmKm9zUulTCw=="
 }
