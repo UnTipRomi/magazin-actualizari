@@ -1,10 +1,10 @@
 {
- "versiune": "0.178.2",
- "descriere": "Vendo Formula: registrul preparatelor se tipareste curat, pe A4. Substantele folosite numai la preparate oficinale nu mai apar la alergeni.",
- "pachet": "pachete/0.178.2.bin",
- "sha256": "f1fc71f7b83d199e4f5b2bf301bfc70b0904f0424927a225b6aef2d1f9f29dd0",
- "marime": 3649332,
+ "versiune": "0.178.3",
+ "descriere": "Manual: capitolul Vendo Formula are poze si explicatii pentru toate butoanele. Programul lucreaza la fel ca 0.178.2.",
+ "pachet": "pachete/0.178.3.bin",
+ "sha256": "324cf6fbc24512babb7bcdbf273f67d48d73d93a766a31a6b0b5c6c4a529e67a",
+ "marime": 3699556,
  "catre": "toti",
- "data": "2026-12-25 22:51",
- "semnatura": "GVXULqI1Dvj/4MeMQ4BJdw5Y4a2sF72zU0atoEuDTzgznv+qIPoKvDfnvyTPpyUQ9ngrxML6/TQWD4czdopQAg=="
+ "data": "2026-12-25 23:05",
+ "semnatura": "oNLURG6tTqPtzXoUls1n3I6rnhwknaze+AkQpOEqiToc9Uba5Keba2lZQHFLr/z/CpTHQYs52zI3eB749luKAQ=="
 }
