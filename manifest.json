@@ -1,10 +1,10 @@
 {
- "versiune": "0.177.3",
- "descriere": "Modul nou, oprit la inceput: Vendo Formula (retete, productie pe loturi, etichete), se porneste din Utilizatori si drepturi. Certificat de garantie in Ajutor - Despre program. Bon la firma neplatitoare: fara coloana TVA. Tastatura ramane in fereastra deschisa.",
- "pachet": "pachete/0.177.3.bin",
- "sha256": "ce41d52e9c74efb5ea42bc01ce36a7361ebe1857a4331947b74a6b749538305d",
- "marime": 3625678,
+ "versiune": "0.177.4",
+ "descriere": "Valoarea stocului ramane corecta si dupa anularea unui document, cand produsul a fost vandut intre timp pe minus: marfa intoarsa acopera imediat vanzarile pe minus.",
+ "pachet": "pachete/0.177.4.bin",
+ "sha256": "ee030974db61bc63efd0ede314027fc7a4e4564da058e534a915b7d3fca98c50",
+ "marime": 3625996,
  "catre": "toti",
- "data": "2026-12-25 19:22",
- "semnatura": "wqLG4/vSNGlrZElj/dh6HT6gm2/3+o+cIEkh/M3UZMSKE5nemCODwdp9L0TE56nADs6t2PakyxVmKm9zUulTCw=="
+ "data": "2026-12-25 20:20",
+ "semnatura": "ksEdZ8IvxmkRHPHSarDCYMdxN06mOjgIPO0D1WFqTMHJZLgvTygKJsbaFw6wijGYmm7b4Q4TBfNXFRUxsfpgCQ=="
 }
