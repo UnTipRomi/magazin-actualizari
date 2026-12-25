@@ -1,10 +1,10 @@
 {
- "versiune": "0.179.0",
- "descriere": "Modul nou, oprit la inceput: Vendo Productie (retete, fise de productie, bon de consum, restituire, bon de predare, cost planificat si real). Se porneste din Utilizatori si drepturi. Capitol nou in manual.",
- "pachet": "pachete/0.179.0.bin",
- "sha256": "6c8197c4dd6c4fe8c271206d86024e019baa844b6986ccb7749889ca091cabbc",
- "marime": 3859436,
+ "versiune": "0.179.1",
+ "descriere": "Vendo Productie: dupa un mesaj de eroare, cursorul revine in campul in care scriai. La reteta noua, campurile de jos nu se mai muta.",
+ "pachet": "pachete/0.179.1.bin",
+ "sha256": "ed97ac01afa6a9345c0083e98a5e5250144f63ca69a34d69ef5d141b2f905e14",
+ "marime": 3859669,
  "catre": "toti",
- "data": "2026-12-26 00:05",
- "semnatura": "Yb/gq+/U+QY+vm4fZenwkt+BmbzQP6kr5+LqLu6i2z99t+KFotyRVi13EzRsBMnqy5U9IjU2vsWho+Lm96R/Dw=="
+ "data": "2026-12-26 00:26",
+ "semnatura": "X+XFQI5iSXPDjA2dKRU5tRZteimqLI6ogVez8qiDzXaUVasSI4MLPN98WGVs8PLJ3yy3vgyuPEspQONFCgwBBg=="
 }
