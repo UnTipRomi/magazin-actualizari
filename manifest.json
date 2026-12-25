@@ -1,10 +1,10 @@
 {
- "versiune": "0.176.42",
- "descriere": "Bon incasat cu Esc: la „Nu, corectez” (marfa expirata sau alt avertisment) programul se intoarce direct pe bon.",
- "pachet": "pachete/0.176.42.bin",
- "sha256": "921580f2fe858987ddb36a7bae9ed966143b587973fa72f4514c659ece547317",
- "marime": 3840742,
+ "versiune": "0.176.43",
+ "descriere": "PV de iesire, consum la lucrari si lipsa la inventar se trec la costul real din loturi. Copia zilnica se face si daca programul ramane pornit noaptea. Intrebare la incasare in numerar fara document. Reparatii mici.",
+ "pachet": "pachete/0.176.43.bin",
+ "sha256": "5cfc08b1773a1f384553a6cba2e7075fe919ca3b19d0f5ba4c4c1a5fae1f1143",
+ "marime": 3842403,
  "catre": "toti",
- "data": "2026-12-25 01:33",
- "semnatura": "7C0TAH10lt9AsRtu430Nc/3AcCvIO7/phBhIok4WiVpAb3Me0NvCdaEvU2GPbq2meGCRbUcMJgoxVSTNh/nZAA=="
+ "data": "2026-12-25 08:46",
+ "semnatura": "EwC2Y6+YkkpfLgq0nWZHnybcscBwWINe7xdJzsxM+V6x1nT7faymCwJSXBjVEvFddPB/3SIn7pv307hbOSYkDA=="
 }
