@@ -1,10 +1,10 @@
 {
- "versiune": "0.178.3",
- "descriere": "Manual: capitolul Vendo Formula are poze si explicatii pentru toate butoanele. Programul lucreaza la fel ca 0.178.2.",
- "pachet": "pachete/0.178.3.bin",
- "sha256": "324cf6fbc24512babb7bcdbf273f67d48d73d93a766a31a6b0b5c6c4a529e67a",
- "marime": 3699556,
+ "versiune": "0.179.0",
+ "descriere": "Modul nou, oprit la inceput: Vendo Productie (retete, fise de productie, bon de consum, restituire, bon de predare, cost planificat si real). Se porneste din Utilizatori si drepturi. Capitol nou in manual.",
+ "pachet": "pachete/0.179.0.bin",
+ "sha256": "6c8197c4dd6c4fe8c271206d86024e019baa844b6986ccb7749889ca091cabbc",
+ "marime": 3859436,
  "catre": "toti",
- "data": "2026-12-25 23:05",
- "semnatura": "oNLURG6tTqPtzXoUls1n3I6rnhwknaze+AkQpOEqiToc9Uba5Keba2lZQHFLr/z/CpTHQYs52zI3eB749luKAQ=="
+ "data": "2026-12-26 00:05",
+ "semnatura": "Yb/gq+/U+QY+vm4fZenwkt+BmbzQP6kr5+LqLu6i2z99t+KFotyRVi13EzRsBMnqy5U9IjU2vsWho+Lm96R/Dw=="
 }
