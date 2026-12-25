@@ -1,10 +1,10 @@
 {
- "versiune": "0.179.1",
- "descriere": "Vendo Productie: dupa un mesaj de eroare, cursorul revine in campul in care scriai. La reteta noua, campurile de jos nu se mai muta.",
- "pachet": "pachete/0.179.1.bin",
- "sha256": "ed97ac01afa6a9345c0083e98a5e5250144f63ca69a34d69ef5d141b2f905e14",
- "marime": 3859669,
+ "versiune": "0.179.2",
+ "descriere": "Drept nou la Stocuri: Vede pretul si valoarea de intrare. Cine vedea pretul il vede si acum; rolurile Productie si Lucrator sectie nu. Bifa grupei arata corect cand schimbi rolul.",
+ "pachet": "pachete/0.179.2.bin",
+ "sha256": "3bcf2cff43dbbfaf81393451167fb55a2ba360fc49d7608e0dab6cabd93284fb",
+ "marime": 3860575,
  "catre": "toti",
- "data": "2026-12-26 00:26",
- "semnatura": "X+XFQI5iSXPDjA2dKRU5tRZteimqLI6ogVez8qiDzXaUVasSI4MLPN98WGVs8PLJ3yy3vgyuPEspQONFCgwBBg=="
+ "data": "2026-12-26 00:51",
+ "semnatura": "woplmNkOMtLRTkN2yDrrNrWhzl9m30ZV5XqQVeDgrg3aiYt52sPoi10gR/YgkYlykjd14ywpVFH6R+2wIyyHDw=="
 }
