@@ -1,10 +1,10 @@
 {
- "versiune": "0.178.1",
- "descriere": "Vendo Formula: la tiparire intreaba pe ce imprimanta; dupa salvare intreaba daca tiparesti eticheta. Eticheta de farmacie scrie si ce contine. Materia prima expirata este refuzata imediat.",
- "pachet": "pachete/0.178.1.bin",
- "sha256": "b07cf09cc2f64b6318a6d0e2860e84688fb71a34aba2bf7c853d19ba8336f711",
- "marime": 3649055,
+ "versiune": "0.178.2",
+ "descriere": "Vendo Formula: registrul preparatelor se tipareste curat, pe A4. Substantele folosite numai la preparate oficinale nu mai apar la alergeni.",
+ "pachet": "pachete/0.178.2.bin",
+ "sha256": "f1fc71f7b83d199e4f5b2bf301bfc70b0904f0424927a225b6aef2d1f9f29dd0",
+ "marime": 3649332,
  "catre": "toti",
- "data": "2026-12-25 22:17",
- "semnatura": "m5Vj91ZBi8K7OR6NlKe4Redk6yAch8ryu2iey/7+NwjRh86C2aXDYTu2p4+z0vCVMcw7X65IpmlwbhrBfwzSDA=="
+ "data": "2026-12-25 22:51",
+ "semnatura": "GVXULqI1Dvj/4MeMQ4BJdw5Y4a2sF72zU0atoEuDTzgznv+qIPoKvDfnvyTPpyUQ9ngrxML6/TQWD4czdopQAg=="
 }
