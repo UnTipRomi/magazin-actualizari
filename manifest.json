@@ -1,10 +1,10 @@
 {
- "versiune": "0.177.4",
- "descriere": "Valoarea stocului ramane corecta si dupa anularea unui document, cand produsul a fost vandut intre timp pe minus: marfa intoarsa acopera imediat vanzarile pe minus.",
- "pachet": "pachete/0.177.4.bin",
- "sha256": "ee030974db61bc63efd0ede314027fc7a4e4564da058e534a915b7d3fca98c50",
- "marime": 3625996,
+ "versiune": "0.178.0",
+ "descriere": "Vendo Formula: preparate de farmacie, oprite la inceput. Preparatul intra in stoc ca produs al lui si se vinde pe bon; registru si eticheta. Se pornesc din Utilizatori si drepturi.",
+ "pachet": "pachete/0.178.0.bin",
+ "sha256": "c836c7a9ea10292efc77ab02022c897c2d8c5dee97c77a3c41a8a216622c8ec9",
+ "marime": 3647923,
  "catre": "toti",
- "data": "2026-12-25 20:20",
- "semnatura": "ksEdZ8IvxmkRHPHSarDCYMdxN06mOjgIPO0D1WFqTMHJZLgvTygKJsbaFw6wijGYmm7b4Q4TBfNXFRUxsfpgCQ=="
+ "data": "2026-12-25 21:38",
+ "semnatura": "PlDuUJ+dvQC2PL2khe1LXZcGCSRjv0Xv5p9/MaF67jbR9Wd1PCXzka+uiH87FBDkSEssHPVa09GBRTgOb4SEDg=="
 }
