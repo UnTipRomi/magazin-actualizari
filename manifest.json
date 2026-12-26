@@ -1,10 +1,10 @@
 {
- "versiune": "0.180.0",
- "descriere": "20 de reparatii dupa audit: import si cota TVA la firma neplatitoare, fisa produsului, desfacere ambalaj la retur si stornare, reinitializare totala, raport SGR, inventar, cantar, Vendo Productie in luna inchisa. Manual actualizat.",
- "pachet": "pachete/0.180.0.bin",
- "sha256": "d4b30f42ace607c3f9f3a3b1bee7ba6c406a5a3b8b59b1b9239ea5486b20cfb9",
- "marime": 3865948,
+ "versiune": "0.180.1",
+ "descriere": "Meniuri: submeniul ramane deschis cand duci mouse-ul oblic spre el. Dupa desfacerea unui ambalaj, stornarea catre furnizor si documentele vechi in cutii arata stocul cu unitatea lui (BUC).",
+ "pachet": "pachete/0.180.1.bin",
+ "sha256": "9c04ead82c8ddef31d1d4275f98ba84c6a706480fa038e60852d867c9db9b977",
+ "marime": 3866409,
  "catre": "toti",
- "data": "2026-12-26 12:03",
- "semnatura": "AoOD/3g3gHihdDe2Nd4ON+/oNl7hYo6Iw+mBuOFDYilhQMxwbi20QV+QiIj2H0nA3y398my2uWilAil+4G2ICw=="
+ "data": "2026-12-26 12:43",
+ "semnatura": "7lxnSVulVtTvpATuZSsrXiHp9kF8BCkJgWox1zqEDUCcWLIoDPkj5Z1GyZMmIsh5EJ9Uzqx9uKvbKDq0HeAABw=="
 }
