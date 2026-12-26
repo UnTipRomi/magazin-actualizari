@@ -1,10 +1,10 @@
 {
- "versiune": "0.180.1",
- "descriere": "Meniuri: submeniul ramane deschis cand duci mouse-ul oblic spre el. Dupa desfacerea unui ambalaj, stornarea catre furnizor si documentele vechi in cutii arata stocul cu unitatea lui (BUC).",
- "pachet": "pachete/0.180.1.bin",
- "sha256": "9c04ead82c8ddef31d1d4275f98ba84c6a706480fa038e60852d867c9db9b977",
- "marime": 3866409,
+ "versiune": "0.180.2",
+ "descriere": "Meniuri: submeniul ramane deschis si cand duci mouse-ul incet spre el.",
+ "pachet": "pachete/0.180.2.bin",
+ "sha256": "663b9952b9495898914465dbc3cdc2e60110b67ea44c4b5f2fbecab88788de7f",
+ "marime": 3866821,
  "catre": "toti",
- "data": "2026-12-26 12:43",
- "semnatura": "7lxnSVulVtTvpATuZSsrXiHp9kF8BCkJgWox1zqEDUCcWLIoDPkj5Z1GyZMmIsh5EJ9Uzqx9uKvbKDq0HeAABw=="
+ "data": "2026-12-26 12:57",
+ "semnatura": "292HxT3s/rW/M4QJzsp2vcY8lbodaVbIiTlQFQTWgCBjYRtyeQ5HKrnrsP/Ju7cfJioSOdLRdmR720RCWrnfDQ=="
 }
