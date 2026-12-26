@@ -1,10 +1,10 @@
 {
- "versiune": "0.179.2",
- "descriere": "Drept nou la Stocuri: Vede pretul si valoarea de intrare. Cine vedea pretul il vede si acum; rolurile Productie si Lucrator sectie nu. Bifa grupei arata corect cand schimbi rolul.",
- "pachet": "pachete/0.179.2.bin",
- "sha256": "3bcf2cff43dbbfaf81393451167fb55a2ba360fc49d7608e0dab6cabd93284fb",
- "marime": 3860575,
+ "versiune": "0.180.0",
+ "descriere": "20 de reparatii dupa audit: import si cota TVA la firma neplatitoare, fisa produsului, desfacere ambalaj la retur si stornare, reinitializare totala, raport SGR, inventar, cantar, Vendo Productie in luna inchisa. Manual actualizat.",
+ "pachet": "pachete/0.180.0.bin",
+ "sha256": "d4b30f42ace607c3f9f3a3b1bee7ba6c406a5a3b8b59b1b9239ea5486b20cfb9",
+ "marime": 3865948,
  "catre": "toti",
- "data": "2026-12-26 00:51",
- "semnatura": "woplmNkOMtLRTkN2yDrrNrWhzl9m30ZV5XqQVeDgrg3aiYt52sPoi10gR/YgkYlykjd14ywpVFH6R+2wIyyHDw=="
+ "data": "2026-12-26 12:03",
+ "semnatura": "AoOD/3g3gHihdDe2Nd4ON+/oNl7hYo6Iw+mBuOFDYilhQMxwbi20QV+QiIj2H0nA3y398my2uWilAil+4G2ICw=="
 }
